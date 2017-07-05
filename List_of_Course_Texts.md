@@ -4,6 +4,7 @@
 
 - [Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description)
     - Polidori, John William. _The Vampyre: A Tale_
+    - Alternate Edition (for reference and supplementary materials): [Frankenstein: Annotated for Scientists, Engineers, and Creators of All Kinds.](https://ezpa.library.ualberta.ca/ezpAuthen.cgi?url=http://www.jstor.org/stable/j.ctt1pk3jfp#)
 
 - [_The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.](https://us.macmillan.com/books/9780765333629)
     - Borges, Jorge Luis. “The Aleph”
