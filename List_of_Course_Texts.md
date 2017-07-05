@@ -3,15 +3,15 @@
 Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012. 
 
 _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.
-Borges, Jorge Luis. “The Aleph”
-Butler, Octavia E. “Bloodchild”
-Carrington, Lenora. “White Rabbits”
-Cortazar, Julio. “Axolotl” 
-Gibson, William & John Shirley. “The Belonging Kind”
-Kafka, Franz. “In the Penal Colony”
-Kincaid, Jamaica. “My Mother” 
-Krohn, Leena. _Tainaron: Mail From Another City_
-Okri, Ben. “Worlds that Flourish”
+- Borges, Jorge Luis. “The Aleph”
+- Butler, Octavia E. “Bloodchild”
+- Carrington, Lenora. “White Rabbits”
+- Cortazar, Julio. “Axolotl” 
+- Gibson, William & John Shirley. “The Belonging Kind”
+- Kafka, Franz. “In the Penal Colony”
+- Kincaid, Jamaica. “My Mother” 
+- Krohn, Leena. _Tainaron: Mail From Another City_
+- Okri, Ben. “Worlds that Flourish”
 
 VanderMeer, Jeff. _Annihilation, A Novel._ Macmillan, 2014. 
 
