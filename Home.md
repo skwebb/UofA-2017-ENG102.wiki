@@ -111,8 +111,14 @@ An initial list of article stubs exists below:
         * [[Footnotes|Footnotes]]
         * [[Endnotes|Endnotes]]
         * [[Gloss|Gloss]]
-    * [[Margin|Margin]]
+    * Signs of Reading
+        * [[Annotation|Annotation]]
+        * [[Inscription|Inscription]]
+            * [[Bookplate (ex libris)|Bookplate]]
+            * [[Abcedarium|Abcedarium]]
+            * [[Chronogram|Chronogram]]
         * [[Marginalia|Marginalia]]
+            * [[Manicule|Manicule]]
     * Front-Matter
         * [[Half Title|Half_Title]]
         * [[Title Page|Title_Page]]
@@ -121,6 +127,7 @@ An initial list of article stubs exists below:
         * [[Foreword|Foreword]]
         * [[Preface|Preface]]
         * [[Introduction|Introduction]]
+        * [[Abstract|Abstract]]
         * [[Prologue|Prologue]]
     * End-matter
         * [[Epilogue|Epilogue]]
