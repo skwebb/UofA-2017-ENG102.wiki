@@ -1,5 +1,7 @@
 # List of Course Texts
 
+## Required Course Texts
+
 Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012. 
 
 _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.
@@ -14,6 +16,9 @@ _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, 
 - Okri, Ben. “Worlds that Flourish”
 
 VanderMeer, Jeff. _Annihilation, A Novel._ Macmillan, 2014. 
+
+
+## Further Course Texts
 
 - “The Wanderer” from Anglo-Saxon Verse
 - Achebe, Chinua. “Dead Men’s Path”
