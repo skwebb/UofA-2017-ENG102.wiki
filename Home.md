@@ -1,77 +1,139 @@
 # Welcome to the UofA-2017-ENG102 wiki!
 
-This course wiki will be the place where students will submit their wiki entries on literary terms. Furthermore, students will submit examples of these literary terms that are found in the course texts. 
+This course wiki will be the place where students will submit their wiki entries on literary terms. Furthermore, students will submit examples of these literary terms that are found in the [[course texts|List_of_Course_Texts]]. 
 
-As this is a collaborative wiki, student contributions will constitute a portion of their participation mark for this course. Moreover, this will be a training exercise in both critical literary terminology and proper MLA citation style. 
+As this is a collaborative wiki, student contributions will constitute a portion of their participation mark for this course. Moreover, this will be a training exercise in both critical literary terminology and proper [MLA citation style](https://owl.english.purdue.edu/owl/resource/747/01/). 
+
+Students have guidelines for their submissions, both for [[expanding article stubs|Submitting_Entries]] and for [[providing examples|Submitting_Examples]].
 
 The resulting articles of this course wiki will be used by students to help prepare them for both their midterm and final exam.
 
 An initial list of article stubs exists below:
 * [[Formal Elements|Formal_Elements]]
-    * [[Fable|Fable]]
-        * [[Beast Fable|Beast_Fable]]
-    * [[Poem|Poem]]
-        * [[Stanza|Stanza]]
-        * [[Sonnet|Sonnet]]
-        * [[Epic|Epic]]
-        * [[Canto|Canto]]
-        * [[Ballad|Ballad]]
     * [[Rhyme|Rhyme]]
         * [[Perfect Rhyme|Perfect_Rhyme]]
             * [[Masculine Rhyme|Masculine_Rhyme]]
             * [[Feminine Rhyme|Feminine_Rhyme]]
-                * Double Rhyme
-                * Triple Rhyme
-        * Rime Riche (Half-Rhyme)
-            * Consonance Rhyme
-            * Assonance Rhyme
-        * Eye Rhyme
-        * Rhyme Placement
-            * End Rhyme
-            * Internal Rhyme (Leonine Rhyme)
-            * Beginning Rhyme
-        * Rhyme Scheme
-            * Spenserian
-    * Meter
-        * Foot
-            * Iamb
-            * Trochee
-            * Anapest
-            * Dactyl
-            * Spondee
-            * Pyrrhic
-        * Monometer
-        * Dimeter
-        * Trimeter
-        * Tetrameter
-        * Pentameter
-        * Hexameter
-        * Heptameter
-        * Octameter
-    * Verse
-* Figure of Speech
-    * Trope
-        * Metaphor
-        * Metonymy
-        * Personification
-        * Simile
-        * Syndoche
-    * Rhetorical Figure
-        * Antithesis
-        * Apostrophe
-        * Chiasmus
-        * Parallelism
-        * Rhetorical Questions
-        * Syllepsis
-        * Zuegma
-        * Amplification
-        * Anaphora
-        * Antomasia
-        * Asyndeton
-        * Hyperbaton
-        * Occultatio
-        * Occupatio
-        * Paralipsis (Praeteritio)
-        * Periphrasis (Pleonasm)
-        * Pun (Paranomasia)
-* 
+                * [[Double Rhyme|Double_Rhyme]]
+                * [[Triple Rhyme|Triple_Rhyme]]
+        * [[Rime Riche (Half-Rhyme)|Rime_Riche]]
+            * [[Consonance Rhyme|Consonance_Rhyme]]
+            * [[Assonance Rhyme|Assonance_Rhyme]]
+        * [[Eye Rhyme|Eye_Rhyme]]
+        * [[Rhyme Placement|Rhyme_Placement]]
+            * [[End Rhyme|End_Rhyme]]
+            * [[Internal Rhyme (Leonine Rhyme)|Internal_Rhyme]]
+            * [[Beginning Rhyme|Beginning_Rhyme]]
+        * [[Rhyme Scheme|Rhyme_Scheme]]
+    * [[Scansion|Scansion]]
+        * [[Emphasis (Stress, Accent)|Emphasis]]
+            * [[Word Accent|Word_Accent]]
+            * [[Rhetorical Accent|Rhetorical_Accent]]
+            * [[Metrical Accent|Metrical_Accent]]
+        * [[Stressed (Accent)|Stressed]]
+        * [[Unstressed (Accent)|Unstressed]]
+    * [[Meter (Pattern, Rhythm)|Meter]]
+        * [[Foot|Foot]]
+            * [[Metrical Unit|Metrical Unit]]
+            * [[Iamb|Iamb]]
+            * [[Trochee|Trochee]]
+            * [[Anapest|Anapest]]
+            * [[Dactyl|Dactyl]]
+            * [[Spondee|Spondee]]
+            * [[Pyrrhic|Pyrrhic]]
+        * [[Monometer|Monometer]]
+        * [[Dimeter|Dimeter]]
+        * [[Trimeter|Trimeter]]
+        * [[Tetrameter|Tetrameter]]
+        * [[Pentameter|Pentameter]]
+        * [[Hexameter|Hexameter]]
+        * [[Heptameter|Heptameter]]
+        * [[Octameter|Octameter]]
+    * [[Verse|Verse]]
+        * [[Poem|Poem]]
+            * [[Stanza|Stanza]]
+            * [[Sonnet|Sonnet]]
+            * [[Epic|Epic]]
+            * [[Canto|Canto]]
+            * [[Ballad|Ballad]]
+                *[[Broadside Ballad|Broadside_Ballad]]
+    * [[Prose|Prose]]
+        * [[Novel|Novel]]
+            * [[Novella|Novella]]
+        * [[Short Story|Short_Story]]
+        * [[Epistle|Epistle]]
+        * [[Essay|Essay]]
+        * [[Fable|Fable]]
+            * [[Beast Fable|Beast_Fable]]
+* [[Figure of Speech|Figure_of_Speech]]
+    * [[Trope|Trope]]
+        * [[Metaphor|Metaphor]]
+        * [[Metonymy|Metonymy]]
+        * [[Personification|Personification]]
+        * [[Simile|Simile]]
+        * [[Syndoche|Syndoche]]
+    * [[Rhetorical Figure|Rhetorical Figure]]
+        * [[Antithesis|Antithesis]]
+        * [[Apostrophe|Apostrophe]]
+        * [[Chiasmus|Chiasmus]]
+        * [[Parallelism|Parallelism]]
+        * [[Rhetorical Questions|Rhetorical_Questions]]
+        * [[Syllepsis|Syllepsis]]
+        * [[Zuegma|Zuegma]]
+        * [[Amplification|Amplification]]
+        * [[Anaphora|Anaphora]]
+        * [[Antomasia|Antomasia]]
+        * [[Asyndeton|Asyndeton]]
+        * [[Hyperbaton|Hyperbaton]]
+        * [[Occultatio|Occultatio]]
+        * [[Occupatio|Occupatio]]
+        * [[Paralipsis (Praeteritio)|Paralipsis]]
+        * [[Periphrasis (Pleonasm)|Periphrasis]]
+        * [[Pun (Paranomasia)|Pun]]
+* [[Fallacy|Fallacy]]
+    * [[Affective Fallacy|Affective_Fallacy]]
+    * [[Intentional Fallacy|Intentional_Fallacy]]
+    * [[Fallacy of Expressive Form|Fallacy_of_Expressive_Form]]
+    * [[Pathetic Fallacy|Pathetic_Fallacy]]
+    * [[Paradox|Paradox]]
+* Elements of a Text
+    * [[Table|Table]]
+        * [[Table of Contents|Table_of_Contents]]
+        * [[Index|Index]]
+    * [[Citation|Citation]]
+        * [[Bibliography (Works Cited)|Bibliography]]
+        * [[Parenthetical Citation|Parenthetical_Citation]]
+    * [[Notes|Notes]]
+        * [[Footnotes|Footnotes]]
+        * [[Endnotes|Endnotes]]
+        * [[Gloss|Gloss]]
+    * [[Margin|Margin]]
+        * [[Marginalia|Marginalia]]
+    * Front-Matter
+        * [[Half Title|Half_Title]]
+        * [[Title Page|Title_Page]]
+        * [[Frontispiece|Frontispiece]]
+        * [[Dedication|Dedication]]
+        * [[Foreword|Foreword]]
+        * [[Preface|Preface]]
+        * [[Introduction|Introduction]]
+        * [[Prologue|Prologue]]
+    * End-matter
+        * [[Epilogue|Epilogue]]
+        * [[Colophon|Colophon]]
+        * [[Afterword|Afterword]] 
+        * [[Appendix (Addendum)|Appendix]]
+        * [[Glossary|Glossary]]
+    * [[Pastedown|Pastedown]]
+    * [[Chapter|Chapter]]
+    * [[Volume|Volume]]
+    * [[Watermark|Watermark]]
+    * [[Imprint|Imprint]]
+    * [[Font (Typeface)|Font]]
+        * [[Blackletter|Blackletter]]
+        * [[Roman|Roman]]
+        * [[Italic|Italic]]
+    * [[Paratext|Paratext]]
+    * [[Hypotext|Hypotext]]
+    * [[Intertextuality|Intertextuality]]
+        * [[Epigraph|Epigraph]]
