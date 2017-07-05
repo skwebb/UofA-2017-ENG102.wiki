@@ -46,7 +46,7 @@
 - Paine, Thomas. _[[Rights of Man|Rights_of_Man]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=330768&site=ehost-live&scope=site)
 - [[Said, Edward W.|Edward_Said]] _The Edward Said Reader._ Moustafa Bayoumi and Andrew Rubin, eds. [(link to online text)](http://www.tandfebooks.com.login.ezproxy.library.ualberta.ca/doi/book/10.4324/9780203888070)
 - Swift, Jonathan. _[[A Modest Proposal|A_Modest_Proposal]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=332793&site=ehost-live&scope=site)
-- Wollstonecraft, Mary. _[[Vindication of the Rights of Men|Vindication_of_the_Rights_of_Men]]_ [(link to online text)]()
-- Wollstonecraft, Mary. _[[Vindication of the Rights of Woman|Vindication_of_the_Rights_of_Woman]]_ [(link to online text)]()
-- Wordsworth, William. [[“Tintern Abbey”|Tintern_Abbey]] [(link to online text)]()
+- Wollstonecraft, Mary. _[[Vindication of the Rights of Men|Vindication_of_the_Rights_of_Men]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=363617&site=ehost-live&scope=site)
+- Wollstonecraft, Mary. _[[Vindication of the Rights of Woman|Vindication_of_the_Rights_of_Woman]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=363617&site=ehost-live&scope=site)
+- Wordsworth, William. [[“Tintern Abbey”|Tintern_Abbey]] [(link to online text)](https://en.wikisource.org/wiki/Lines_written_a_few_miles_above_Tintern_Abbey)
 
