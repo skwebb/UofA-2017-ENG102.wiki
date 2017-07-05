@@ -2,9 +2,10 @@
 
 ## Required Course Texts
 
-- Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012. 
+- [Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description)
+    - Polidori, John William. _The Vampyre: A Tale_
 
-- _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.
+- [_The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.](https://us.macmillan.com/books/9780765333629)
     - Borges, Jorge Luis. “The Aleph”
     - Butler, Octavia E. “Bloodchild”
     - Carrington, Lenora. “White Rabbits”
@@ -15,7 +16,7 @@
     - Krohn, Leena. _Tainaron: Mail From Another City_
     - Okri, Ben. “Worlds that Flourish”
 
-- VanderMeer, Jeff. _Annihilation, A Novel._ Macmillan, 2014. 
+- [VanderMeer, Jeff. _Annihilation, A Novel._ Macmillan, 2014.](https://us.macmillan.com/books/9780374104092) 
 
 
 ## Further Course Texts
@@ -42,7 +43,6 @@
 - Lewis, Matthew Gregory, “Bothwell’s Bonny Jane”
 - Milton, John. _Paradise Lost_
 - Paine, Thomas. _Rights of Man_
-- Polidori, John. _The Vampyre_
 - Said, Edward W. _The Edward Said Reader._ Moustafa Bayoumi and Andrew Rubin, eds.
 - Swift, Jonathan. _A Modest Proposal_
 - Wollstonecraft, Mary. _Vindication of the Rights of Men_
