@@ -22,7 +22,7 @@ That does not mean that it is not helpful to also consult other generalist sites
 
 Between the OED and the Literary Dictionaries, choose passages that either compliment, reinforce and expand upon your existing working definition of the term. If you are starting without a draft, consult multiple sources to get a nuanced idea of your term before drafting a working definition, and only then select passages to bolster your definition. 
 
-All sources consulted should be cited and any direct citations should be noted with additional [[parenthetical referencing|Parenthetical_Citation]]. 
+All sources consulted should be cited and any direct citations should be noted with additional [[parenthetical referencing|Parenthetical_Citation]] and using [MLA style](https://owl.english.purdue.edu/owl/resource/747/1/). 
 
 You should read through your work multiple times, at least once aloud, to check for errors and to test the style and flow of your work.
 
