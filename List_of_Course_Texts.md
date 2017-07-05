@@ -2,8 +2,7 @@
 
 ## Required Course Texts
 
-### [[Frankenstein|Frankenstein]]
-- [Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description)
+- Shelley, Mary Wollstonecraft. _[[Frankenstein; Or, The Modern Prometheus.|Frankenstein]]_ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. [Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description)
     - Polidori, John William. _[[The Vampyre: A Tale|The_Vampyre]]_
     - Alternate Edition (for reference and supplementary materials): [Frankenstein: Annotated for Scientists, Engineers, and Creators of All Kinds.](https://ezpa.library.ualberta.ca/ezpAuthen.cgi?url=http://www.jstor.org/stable/j.ctt1pk3jfp#)
 
@@ -23,7 +22,7 @@
 
 ## Further Course Texts (with links)
 
-- [[“The Wanderer”|The_Wanderer]] from Anglo-Saxon Verse [(link to online text)]()
+- [[“The Wanderer”|The_Wanderer]] from Anglo-Saxon Verse [(link to online text)](http://www.anglo-saxons.net/hwaet/?do=get&type=text&id=Wdr&numbering=5)
 - Achebe, Chinua. [[“Dead Men’s Path”|Dead_Men's_Path]] [(link to online text)]()
 - _[[Aesop’s Fables|Aesop's_Fables]]_ [(link to online text)]()
 - Alighieri, Dante. _[[The Inferno|The_Inferno]]_ [(link to online text)]()
