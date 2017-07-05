@@ -56,7 +56,7 @@ An initial list of article stubs exists below:
             * [[Epic|Epic]]
             * [[Canto|Canto]]
             * [[Ballad|Ballad]]
-                *[[Broadside Ballad|Broadside_Ballad]]
+                * [[Broadside Ballad|Broadside_Ballad]]
     * [[Prose|Prose]]
         * [[Novel|Novel]]
             * [[Novella|Novella]]
