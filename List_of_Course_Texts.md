@@ -1,1 +1,31 @@
 # List of Course Texts
+
+- “The Wanderer” from Anglo-Saxon Verse
+- Achebe, Chinua. “Dead Men’s Path”
+- _Aesop’s Fables_
+- Alighieri, Dante. _The Inferno_
+- Anglo-Saxon Riddles
+- Borges, Jorge Luis. “The Library of Babel”
+- Bunyan, John. _The Pilgrim’s Progress_
+- Burke, Edmund. _Reflections on the Revolution in France_
+- Burns, Robert. “Halloween”
+- Byron, George Gordon, Lord. “Darkness”
+- Byron, George Gordon, Lord. “Prometheus” 
+- Byron, George Gordon, Lord. “The Alpine Journal”
+- Chaucer, Geoffrey. _The Canterbury Tales_
+- Coleridge, Samuel Taylor. “The Rime of the Ancient Mariner”
+- Dumont, Marilyn. _The Pemmican Eaters_
+- Fisher, Mark. _The Weird and the Eerie_
+- Foucault, Michel. _A Companion to Foucault._ Christopher Falzon, Timothy O’Leary, Jana 	Sawicki, eds. 
+- King, Thomas. “A Short History of Indians in Canada”
+- Lamb, Charles, “Old Familiar Faces”
+- Lewis, Matthew Gregory, “Bothwell’s Bonny Jane”
+- Milton, John. _Paradise Lost_
+- Paine, Thomas. _Rights of Man_
+- Polidori, John. _The Vampyre_
+- Said, Edward W. _The Edward Said Reader._ Moustafa Bayoumi and Andrew Rubin, eds.
+- Swift, Jonathan. _A Modest Proposal_
+- Wollstonecraft, Mary. _Vindication of the Rights of Men_
+- Wollstonecraft, Mary. _Vindication of the Rights of Woman_
+- Wordsworth, William. “Tintern Abbey”
+
