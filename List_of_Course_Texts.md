@@ -24,9 +24,9 @@
 
 - [[“The Wanderer”|The_Wanderer]] from Anglo-Saxon Verse [(link to online text)](http://www.anglo-saxons.net/hwaet/?do=get&type=text&id=Wdr&numbering=5)
 - Achebe, Chinua. [[“Dead Men’s Path”|Dead_Men's_Path]] [(link to online text)]()
-- _[[Aesop’s Fables|Aesop's_Fables]]_ [(link to online text)]()
-- Alighieri, Dante. _[[The Inferno|The_Inferno]]_ [(link to online text)]()
-- [[Anglo-Saxon Riddles|Anglo-Saxon_Riddles]] [(link to online text)]()
+- _[[Aesop’s Fables|Aesop's_Fables]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=314133&site=ehost-live&scope=site)
+- Alighieri, Dante. _[[The Inferno|The_Inferno]]_ [(link to online text)](http://login.ezproxy.library.ualberta.ca/login?url=http://search.ebscohost.com/login.aspx?direct=true&db=nlebk&AN=367518&site=ehost-live&scope=site)
+- [[Anglo-Saxon Riddles|Anglo-Saxon_Riddles]] [(link to online text)](https://en.wikisource.org/wiki/Anglo-Saxon_Riddles_of_the_Exeter_Book)
 - Borges, Jorge Luis. [[“The Library of Babel”|The_Library_of_Babel]] [(link to online text)](https://archive.org/details/TheLibraryOfBabel)
 - Bunyan, John. _[[The Pilgrim’s Progress|The_Pilgrim's_Progress]]_ [(link to online text)]()
 - Burke, Edmund. _[[Reflections on the Revolution in France|Reflections_on_the_Revolution_in_France]]_ [(link to online text)]()
