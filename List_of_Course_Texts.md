@@ -25,7 +25,7 @@
 - _Aesop’s Fables_
 - Alighieri, Dante. _The Inferno_
 - Anglo-Saxon Riddles
-- Borges, Jorge Luis. “The Library of Babel”
+- [Borges, Jorge Luis. “The Library of Babel”](https://archive.org/details/TheLibraryOfBabel)
 - Bunyan, John. _The Pilgrim’s Progress_
 - Burke, Edmund. _Reflections on the Revolution in France_
 - Burns, Robert. “Halloween”
