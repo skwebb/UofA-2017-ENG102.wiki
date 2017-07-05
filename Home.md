@@ -97,6 +97,10 @@ An initial list of article stubs exists below:
     * [[Pathetic Fallacy|Pathetic_Fallacy]]
     * [[Paradox|Paradox]]
 * Elements of a Text
+    * [[Paratext|Paratext]]
+    * [[Hypotext|Hypotext]]
+    * [[Intertextuality|Intertextuality]]
+        * [[Epigraph|Epigraph]]
     * [[Table|Table]]
         * [[Table of Contents|Table_of_Contents]]
         * [[Index|Index]]
@@ -133,7 +137,3 @@ An initial list of article stubs exists below:
         * [[Blackletter|Blackletter]]
         * [[Roman|Roman]]
         * [[Italic|Italic]]
-    * [[Paratext|Paratext]]
-    * [[Hypotext|Hypotext]]
-    * [[Intertextuality|Intertextuality]]
-        * [[Epigraph|Epigraph]]
