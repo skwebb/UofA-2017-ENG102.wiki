@@ -6,7 +6,7 @@
     - Polidori, John William. _[[The Vampyre: A Tale|The_Vampyre]]_
     - Alternate Edition (for reference and supplementary materials): [Frankenstein: Annotated for Scientists, Engineers, and Creators of All Kinds.](https://ezpa.library.ualberta.ca/ezpAuthen.cgi?url=http://www.jstor.org/stable/j.ctt1pk3jfp#)
 
-- [_The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. Tor, 2011.](https://us.macmillan.com/books/9780765333629)
+- _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. [Tor, 2011.](https://us.macmillan.com/books/9780765333629)
     - Borges, Jorge Luis. [[“The Aleph”|The_Aleph]]
     - Butler, Octavia E. [[“Bloodchild”|Bloodchild]]
     - Carrington, Lenora. [[“White Rabbits”|White_Rabbits]]
