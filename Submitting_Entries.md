@@ -2,10 +2,31 @@
 
 Here is a step by step guide to researching, composing, and submitting an entry for the shared course wiki.
 
-## Research
+## Research and Composition
 
-## Composing and Editing
+Some terms will be introduced in class while others may demand that you research and become familiar with them on your own. 
+
+For those that are introduced in class, whatever notes you took will be your starting point. Revisit these notes and draft out your understanding of the term in your own words. Do not be overly concerned with complicating your language. Plain language is probably better at this point. 
+
+If you are independently pursuing a term, the first step is to look it up. This is also the second step for terms introduced in class. 
+
+Typical places to look up a term include, but are not limited to:
+- Oxford Dictionary of Literary Terms (online, through the library catalogue)
+- Routledge Dictionary of Literary Terms (online, through the library catalogue)
+- Bedford Glossary of Critical and Literary Terms (print, available at the Rutherford)
+
+The above are subject specific guides. Unlike generalist dictionaries (or sites like wikipedia), these resources are geared towards Literature. That means that you have the pertinent description of terms for English Literature and also less irrelevant information to sift through. 
+
+That does not mean that it is not helpful to also consult other generalist sites. In our case, you are also encouraged to look up your term in the Oxford English Dictionary (online, through the library catalogue). In most cases, the OED will give you origins of the varying definitions of your term. 
+
+Between the OED and the Literary Dictionaries, choose passages that either compliment, reinforce and expand upon your existing working definition of the term. If you are starting without a draft, consult multiple sources to get a nuanced idea of your term before drafting a working definition, and only then select passages to bolster your definition. 
+
+All sources consulted should be cited and any direct citations should be noted with additional [[parenthetical referencing|Parenthetical_Citation]]. 
+
+You should read through your work multiple times, at least once aloud, to check for errors and to test the style and flow of your work.
 
 ## Submission
+
+
 
 ## Revisions and Re-submissions
