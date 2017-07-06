@@ -144,3 +144,6 @@ An initial list of article stubs exists below:
     * [[Blackletter|Blackletter]]
     * [[Roman|Roman]]
     * [[Italic|Italic]]
+##### [[Criticism|Criticism]]
+- [[Antithetical Criticism|Antithetical_Criticism]]
+- 
