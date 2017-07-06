@@ -2,20 +2,20 @@
 
 ## Required Course Texts
 
-- Shelley, Mary Wollstonecraft. _[[Frankenstein; Or, The Modern Prometheus.|Frankenstein]]_ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. [Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description)
-    - Polidori, John William. _[[The Vampyre: A Tale|The_Vampyre]]_
+- Shelley, Mary Wollstonecraft. _[[Frankenstein; Or, The Modern Prometheus.|Frankenstein]]_ The original 1818 text. 3rd Edition. D.L. Macdonald and Kathleen Scherf, eds. [Broadview, 2012.](https://broadviewpress.com/product/frankenstein-third-edition/#tab-description) p.47-221 (175pp.)
+    - Polidori, John William. _[[The Vampyre: A Tale|The_Vampyre]]_ p.293-312 (20pp.)
     - Alternate Edition (for reference and supplementary materials): [Frankenstein: Annotated for Scientists, Engineers, and Creators of All Kinds.](https://ezpa.library.ualberta.ca/ezpAuthen.cgi?url=http://www.jstor.org/stable/j.ctt1pk3jfp#)
 
 - _The Weird: A Compendium of Strange and Dark Stories._ Ann and Jeff VanderMeer, eds. [Tor, 2011.](https://us.macmillan.com/books/9780765333629)
-    - Borges, Jorge Luis. [[“The Aleph”|The_Aleph]]
-    - Butler, Octavia E. [[“Bloodchild”|Bloodchild]]
-    - Carrington, Lenora. [[“White Rabbits”|White_Rabbits]]
-    - Cortazar, Julio. [[“Axolotl”|Axolotl]] 
-    - Gibson, William & John Shirley. [[“The Belonging Kind”|The_Belonging_Kind]]
-    - Kafka, Franz. [[“In the Penal Colony”|In_the_Penal_Colony]]
-    - Kincaid, Jamaica. [[“My Mother”|My_Mother]] 
-    - Krohn, Leena. _[[Tainaron: Mail From Another City|Tainaron]]_
-    - Okri, Ben. [[“Worlds that Flourish”|Worlds_that_Flourish]]
+    - Borges, Jorge Luis. [[“The Aleph”|The_Aleph]] p.296-303 (8pp.)
+    - Butler, Octavia E. [[“Bloodchild”|Bloodchild]] p.630-640 (10pp.)
+    - Carrington, Lenora. [[“White Rabbits”|White_Rabbits]] p.277-279 (3pp.)
+    - Cortazar, Julio. [[“Axolotl”|Axolotl]] p.352-355 (4pp.)
+    - Gibson, William & John Shirley. [[“The Belonging Kind”|The_Belonging_Kind]] p.581-587 (7pp.)
+    - Kafka, Franz. [[“In the Penal Colony”|In_the_Penal_Colony]] p.133-147 (15pp.)
+    - Kincaid, Jamaica. [[“My Mother”|My_Mother]] p.518-520 (3pp.)
+    - Krohn, Leena. _[[Tainaron: Mail From Another City|Tainaron]]_ p.657-694 (38pp.)
+    - Okri, Ben. [[“Worlds that Flourish”|Worlds_that_Flourish]] p.731-738 (8pp.)
 
 - VanderMeer, Jeff. _[[Annihilation, A Novel.|Annihilation]]_ [Macmillan, 2014.](https://us.macmillan.com/books/9780374104092) 
 
