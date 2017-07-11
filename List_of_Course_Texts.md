@@ -12,6 +12,7 @@
     - Carrington, Lenora. [[“White Rabbits”|White_Rabbits]] p.277-279 (3pp.)
     - Carter, Angela. [["The Snow Pavillion"|The_Snow_Pavillion]] p.857-866 (10pp.)
     - Cortazar, Julio. [[“Axolotl”|Axolotl]] p.352-355 (4pp.)
+    - Irwin, Margaret. [["The Book"|The_Book]] p. 183-191 (8pp.)
     - Kafka, Franz. [[“In the Penal Colony”|In_the_Penal_Colony]] p.133-147 (15pp.)
     - Kincaid, Jamaica. [[“My Mother”|My_Mother]] p.518-520 (3pp.)
     - Krohn, Leena. _[[Tainaron: Mail From Another City|Tainaron]]_ p.657-694 (38pp.)
