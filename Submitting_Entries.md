@@ -14,6 +14,9 @@ Typical places to look up a term include, but are not limited to:
 - [Oxford Dictionary of Literary Terms, 4th ed. (online, through the library catalogue)](http://login.ezproxy.library.ualberta.ca/login?url=http://dx.doi.org/10.1093/acref/9780198715443.001.0001)
 - [Oxford Dictionary of Literary Terms, 3rd ed. (online, through the library catalogue)](http://login.ezproxy.library.ualberta.ca/login?url=http://www.oxfordreference.com/view/10.1093/acref/9780199208272.001.0001/acref-9780199208272)
 - [Routledge Dictionary of Literary Terms (online, through the library catalogue)](http://login.ezproxy.library.ualberta.ca/login?url=http://www.myilibrary.com?id=46359)
+- [The Johns Hopkins Guide to Literary Theory and Criticism](http://guides.library.ualberta.ca/databases/johns-hopkins-guide-to-literary-theory-and-criticism)
+- [Routledge Encyclopedia of Literature and Criticism](https://www.library.ualberta.ca/catalog/6005540)
+- [The Literary Encyclopedia](http://guides.library.ualberta.ca/databases/the-literary-encyclopedia)
 - Bedford Glossary of Critical and Literary Terms (print, available at the Rutherford)
 
 The above are subject specific guides. Unlike generalist dictionaries (or user-generated sites like wikipedia), these resources are geared towards Literature. That means that you have the pertinent description of terms for English Literature and also less irrelevant information to sift through. 
