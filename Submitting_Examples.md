@@ -21,3 +21,7 @@ Students should use the above tutorial bar to help them get the proper Markdown 
 ## Revisions
 
 There should be minimal corrections made after submitting examples, but it is certainly possible for students to do this. As the class adds content, students can learn from each other and the instructor will identify model articles. For examples, students should concentrate on revising only their own submissions and not those of other students. 
+
+## Contributor
+
+_Stephen W_
