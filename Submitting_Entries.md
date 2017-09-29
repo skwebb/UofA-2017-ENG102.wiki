@@ -31,6 +31,16 @@ You should read through your work multiple times, at least once aloud, to check 
 
 ## Submission
 
+Students should use the above tutorial bar to help them get the proper Markdown formatting. Switching between the "Write" tab and the "Preview" tab is an excellent way of checking that the format is going to appear correctly.
 
+## Revisions and Additions
 
-## Revisions and Re-submissions
+Over the course of the term, students will learn from looking at other's submissions and are encouraged to revise their own entries. In many cases, we will further refine terms beyond their original definitions as the term carries on, so students can add content to existing entries, even those that they did not originally write. 
+
+## Sources and Contributor
+
+At the very bottom of the entry, students should create two sections: "Sources" and under that "Contributor". In the case of Sources, this should be the place where students list the works they consulted in developing their definition. Moreover, this will be a place for other students to add the references for examples that will be added later. Finally, students should follow the examples seen below this, and have their Contributor section listing their first name and last initial. 
+
+### Contributor
+
+_Stephen W_
