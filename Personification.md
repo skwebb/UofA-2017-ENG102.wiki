@@ -7,7 +7,7 @@ The poem "Darkness" by Lord Byron has multiple examples of personification. Incl
 ### Sources
 "Personification." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-867. Accessed 17 October 2017.
 
-"Darkness (Byron)." _Wikisource_, 27 January 2013, https://en.wikisource.org/wiki/Darkness_(Byron). Accessed 17 October 2017.
+Byron, George Gordon. "Darkness (Byron)." _Wikisource_, 1816, https://en.wikisource.org/wiki/Darkness_(Byron). Accessed 17 October 2017.
 
 ### Contributor
 _Cindy L_
