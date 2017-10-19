@@ -7,7 +7,7 @@ Beast fables are a type of fable that tends to take the form of a short story. I
 ### Sources
 "Beast Fable." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-123. Accessed 17 October 2017.
 
-Aesop. "The Fatal Marriage." _Aesop's Fables_, 2009, http://eds.a.ebscohost.com.login.ezproxy.library.ualberta.ca/ehost/ebookviewer/ebook/bmxlYmtfXzMxNDEzM19fQU41?sid=f50a7947-9419-48bb-afba-b9d16c9b2c23@sessionmgr4010&vid=0&format=EK&lpid=0da2eed2-db5c-4f05-ae3a-05919b416b2e&rid=0. Accessed 17 October 2017.
+Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, https://www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
 
 ### Contributor
 _Cindy L_
