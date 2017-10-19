@@ -5,9 +5,9 @@ Beast fables are a type of fable that tends to take the form of a short story. I
 "The Fatal Marriage" by Aesop. This is a story about a mouse and a lion with the moral that alliances that are driven by greed will often be fatal. Since this story has personified animals and a moral, it can be classified as a beast fable.
 
 ### Sources
-Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, https://www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
+Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
 
-"Beast Fable." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-123. Accessed 17 October 2017.
+"Beast Fable." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-123. Accessed 17 October 2017.
 
 ### Contributor
 _Cindy L_
