@@ -3,6 +3,7 @@ A critical or explanatory note or comment added to an existing text or diagram, 
 
 ## Examples 
 Rephrasing a sentence to understand it better
+
 Drawing a diagram for further understanding 
 
 ### Sources
