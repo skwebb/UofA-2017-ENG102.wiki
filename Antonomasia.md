@@ -1,6 +1,6 @@
 # Definition
 
-Substituting a descriptive word for a persons name.  Antonomasia comes from the Greek word "antonomaizen" which means "to name differently." 
+Substituting a descriptive word in place of a persons name.  Antonomasia comes from the Greek word "antonomaizen" which means "to name differently." 
 
 ## Examples
 
