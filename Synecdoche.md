@@ -1,5 +1,5 @@
 # Definition
-A figure of speech in which the author uses a part of a group represents the entire group, or a large group represents a smaller group.
+A figure of speech in which the author or speaker uses a part of a group represents the entire group, or a large group represents a smaller group.
 
 ## Examples
 *Part Representing a Whole:* "Two heads are better than one"
