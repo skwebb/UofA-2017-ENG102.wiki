@@ -13,3 +13,6 @@ Yvor Winters poetic theory was written in 1939, he portrays the ideological pers
 
 Wikipedia contributors. "Yvor Winters." Wikipedia, The Free Encyclopedia. Wikipedia, The Free Encyclopedia, 2 Jul. 2017. Web. 25 Oct. 2017.
 -Primitivism and Decadence: A Study of American Experimental Poetry Arrow Editions , New York , 1937
+
+##### Contribution
+Seth Mutch
