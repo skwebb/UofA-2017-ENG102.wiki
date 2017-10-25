@@ -10,6 +10,8 @@ ii) When Shakespeare is referred to as "The Bard" instead of Shakespeare.
 
 ## Sources
 
+“Antonomasia .” Literary Terms , literaryterms.net/antonomasia/. Accessed October 25, 2017
+
 ### Contributor  
 
 Ashlyn M
