@@ -2,6 +2,7 @@
 A figure of speech in which the author uses a part of a group represents the entire group, or a large group represents a smaller group.
 
 ## Examples
+*Part Representing a Whole:* "Two heads are better than one"
 
 ## Sources
 Editors. "Synecdoche". _The Literary Encyclopedia._ First published 01 November 2001 
