@@ -1,10 +1,11 @@
 # Definition
-A figure of speech in which the author uses a part of a group represents the entire group, or a large group represents a smaller group. 
+A figure of speech in which the author uses a part of a group represents the entire group, or a large group represents a smaller group.
 
 ## Examples
 
 ## Sources
-Editors. "Synecdoche". _The Literary Encyclopedia._ First published 01 November 2001 [https://www.litencyc.com/php/stopics.php?rec=true&UID=1087, accessed 25 October 2017.]
+Editors. "Synecdoche". _The Literary Encyclopedia._ First published 01 November 2001 
+[[https://www.litencyc.com/php/stopics.php?rec=true&UID=1087](https://www.litencyc.com/php/stopics.php?rec=true&UID=1087), accessed 25 October 2017.]
 
 ### Contributor
 Ben G
