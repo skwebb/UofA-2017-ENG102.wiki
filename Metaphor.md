@@ -11,6 +11,7 @@ She was fairly certain that life was a fashion show
 
 #### Sources
 "Metaphor Examples." YourDictionary, n.d. Web. 25 October 2017. <http://examples.yourdictionary.com/metaphor-examples.html>.
+
 "Metaphor", _The Oxford English Dictionary of Literary Terms, 4th ed._ https://en.oxforddictionaries.com/definition/metaphor 
 
 ##### Contributor 
