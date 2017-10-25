@@ -1,6 +1,6 @@
 # Definition
 
-A style of argument based on criticizing a person themselves rather than the points that they're making.
+A style of argument based on criticizing a person themselves rather than the points that they're making. It is sometimes considered a [fallacy](Fallacy).
 
 ## Examples
 
