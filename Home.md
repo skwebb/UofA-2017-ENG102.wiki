@@ -82,7 +82,7 @@ An initial list of article stubs exists below:
     * [[Zuegma|Zuegma]]
     * [[Amplification|Amplification]]
     * [[Anaphora|Anaphora]]
-    * [[Antomasia|Antomasia]]
+    * [[Antonomasia|Antonomasia]]
     * [[Asyndeton|Asyndeton]]
     * [[Hyperbaton|Hyperbaton]]
     * [[Occultatio|Occultatio]]
