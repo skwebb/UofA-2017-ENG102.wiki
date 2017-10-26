@@ -2,8 +2,12 @@
  Metonymy is a [[Figure of Speech]] that replaces or substitutes a word for another word that is closely associated to it. It is a way to not use the formal word for a subject and instead using a different word that it is linked to. Using metonymy allows writing to have more interesting varieties of sentences rather than just repeating the same word or phrase over and over again. 
 
 ## Examples 
--referring to Washington DC as the United States political hot seat
+1. referring to Washington DC as the United States political hot seat
+2. a pen also known as a written word
+
 ### Sources 
+"Oxford Dictionary of Literary Terms". Metonymy,  http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-718?rskey=0DIsKR&result=721 
+"Examples of Metonymy", http://examples.yourdictionary.com/examples-of-metonymy.html
 
 #### Contributor 
 Kaila W
