@@ -4,6 +4,7 @@
 ## Examples 
 1. referring to Washington DC as the United States political hot seat
 2. a pen also known as a written word
+3. In Frankenstein referring to the monster as Adam 
 
 ### Sources 
 "Oxford Dictionary of Literary Terms". Metonymy,  http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-718?rskey=0DIsKR&result=721 
