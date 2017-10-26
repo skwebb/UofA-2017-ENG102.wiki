@@ -85,7 +85,7 @@ An initial list of article stubs exists below:
     * [[Antonomasia|Antonomasia]]
     * [[Asyndeton|Asyndeton]]
     * [[Hyperbaton|Hyperbaton]]
-    * [[Occultatio|Occultatio]]
+    * [[Occultatio (Apophasis)|Occultatio]]
     * [[Occupatio|Occupatio]]
     * [[Paralipsis (Praeteritio)|Paralipsis]]
     * [[Periphrasis (Pleonasm)|Periphrasis]]
