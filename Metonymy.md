@@ -7,7 +7,7 @@
 
 ### Sources 
 "Oxford Dictionary of Literary Terms". Metonymy,  http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-718?rskey=0DIsKR&result=721 
-"Examples of Metonymy", http://examples.yourdictionary.com/examples-of-metonymy.html
+ "Examples of Metonymy", http://examples.yourdictionary.com/examples-of-metonymy.html
 
 #### Contributor 
 Kaila W
