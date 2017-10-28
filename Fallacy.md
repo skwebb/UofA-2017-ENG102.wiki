@@ -21,7 +21,7 @@ Types of fallacies include:
 * [[Paradox|Paradox]]
 
 ## Sources
-"fallacy, n." *OED Online*. Oxford University Press, June 2017, www.oed.com/view/Entry/67839. Accessed 25 October 2017.
+"fallacy, n." *OED Online*. Oxford University Press, June 2017. www.oed.com/view/Entry/67839. Accessed 25 October 2017.
 
 ### Contributor
 Mark T
