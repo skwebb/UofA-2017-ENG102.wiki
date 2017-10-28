@@ -1,6 +1,6 @@
 # Definition
 
-The belief that judging a text based on the emotional response that it provokes in a reader is invalid. Proponents of [New Criticism](New Criticism) consider such a judgement to be a form of [fallacy](Fallacy).
+The belief that judging a text based on the emotional response that it provokes in a reader is invalid. Proponents of [New Criticism](New_Criticism) consider such a judgement to be a form of [fallacy](Fallacy).
 
 ## Examples
 Those who believe in the idea of affective fallacy would find issue with Edgar Allen Poe's statement that "a poem deserves its title only inasmuch as it excites, by elevating the soul. The value of the poem is in the ratio of this elevating excitement." <sup>1</sup>
