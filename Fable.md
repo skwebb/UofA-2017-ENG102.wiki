@@ -4,7 +4,7 @@ A fable is normally a short fictional story that consists of strong dictation an
 
 ## Examples 
 
-Many fairy tales are fables such as
+Many fairy tales are fables such as:
 1) The tortoise and the hare 
 2) The boy who cried wolf 
 
