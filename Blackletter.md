@@ -4,7 +4,7 @@ A heavy, bold style of font or type. Also referred to as "Gothic Script."
 
 ## Examples
 
-Blackletter can be examined in Broadside Ballads as well as in many fairytales. We examined examples of blackletter within the "Marginalia Hunt" assignment. 
+Blackletter can be examined in [Broadside Ballads](https://github.com/skwebb/UofA-2017-ENG102/wiki/Broadside_Ballad) as well as in many fairytales. We examined examples of blackletter within the "Marginalia Hunt" assignment. 
 
 ## Sources
 
