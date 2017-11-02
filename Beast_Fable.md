@@ -1,5 +1,5 @@
 # Definition
-Beast fables are a type of fable that tends to take the form of a short story. In these stories, [personified](https://github.com/skwebb/UofA-2017-ENG102/wiki/Personification) animals interact with each other and the outcome of their actions demonstrates a life lesson (moral) to the reader. The personified animals are usually representations of human behaviors and human class structure. A well-known writer of beast fables is Aesop.
+Beast fables are a type of [fable](https://github.com/skwebb/UofA-2017-ENG102/wiki/Fable) that tends to take the form of a short story. In these stories, [personified](https://github.com/skwebb/UofA-2017-ENG102/wiki/Personification) animals interact with each other and the outcome of their actions demonstrates a life lesson (moral) to the reader. The personified animals are usually representations of human behaviors and human class structure. A well-known writer of beast fables is Aesop.
 
 ## Examples
 "The Fatal Marriage" by Aesop. This is a story about a mouse and a lion with the moral that alliances that are driven by greed will often be fatal. Since this story has personified animals and a moral, it can be classified as a beast fable.
