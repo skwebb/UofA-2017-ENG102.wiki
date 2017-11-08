@@ -188,6 +188,7 @@ An initial list of article stubs exists below:
     - [[Subaltern Studies|Subaltern_Studies]]
     - [[Orientalism|Orientalism]]
 - [[Poststructuralism|Poststructuralism]]
+    - [[Michel Foucault|Foucault]]
 - [[Practical (Applied) Criticism|Practical_Criticism]]
 - [[Pragmatic Criticism|Pragmatic_Criticism]]
 - [[Print Culture|Print_Culture]]
