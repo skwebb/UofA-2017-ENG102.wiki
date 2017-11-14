@@ -3,9 +3,9 @@ A message written in the beginning of a book with acknowledgement towards somebo
 
 ## Examples
 For my:
-Mother
-Father
-Best friends 
+Mother,
+Father,
+Best friends, or
 Parents 
 
 ### Source 
