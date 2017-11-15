@@ -4,7 +4,7 @@ Intentional fallacy refers to the critique of an authors work based on their int
 
 ## Examples 
 
-An example of intentional fallacy is John Wilson Crocker's review of Frankenstein.  He condemns Mr. Godwin, who he believes to be the author, as saying that the book was only written as a way to indoctrinate and disgust readers.  Instead of reviewing Frankenstein as literary work, he critique's the intentions of the author.  
+An example of intentional fallacy is John Wilson Crocker's review of _Frankenstein_.  He condemns Mr. Godwin, who he believes to be the author, as saying that the book was only written as a way to indoctrinate and disgust readers.  Instead of reviewing _Frankenstein_ as literary work, he critique's the intentions of the author.  
 
 ## Sources
 
