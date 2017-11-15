@@ -11,3 +11,7 @@ An example of intentional fallacy is John Wilson Crocker's review of Frankenstei
 “Intentional fallacy.” English Oxford Living Dictionaries, Oxford University Press, en.oxforddictionaries.com/definition/intentional_fallacy. Date Accessed: November 14, 2017
 
 Shelley, Mary W, and John Wilson Crocker. Frankenstein - Appendix D . Edited by D.L Macdonald and Kathleen Scherf, 3rd ed., Broadview Press. Date Accessed: November 14, 2017
+
+### Contributors 
+
+Ashlyn M
