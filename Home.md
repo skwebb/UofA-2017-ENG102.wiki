@@ -71,7 +71,7 @@ An initial list of article stubs exists below:
     * [[Metonymy|Metonymy]]
     * [[Personification|Personification]]
     * [[Simile|Simile]]
-    * [[Syndoche|Syndoche]]
+    * [[Synecdoche|Synecdoche]]
 * [[Rhetorical Figure|Rhetorical Figure]]
     * [[Antithesis|Antithesis]]
     * [[Apostrophe|Apostrophe]]
