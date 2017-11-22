@@ -1,6 +1,6 @@
 # Definition
 
-Paralipsis is when the speaker pretends to not reveal exactly what they want to give something emphasis.
+Paralipsis is when the speaker pretends to skip over something in order to put emphasis on it.  This word is derived from the Greek word _paraleipein_ meaning "to omit."  
 
 ## Examples 
 
@@ -15,4 +15,8 @@ This is paralipsis because in the last line the author pretends to not have spok
 
 ## Sources
 
+“Paralipsis.” Literary Devices, Literary Devices, 2017, literarydevices.net/paralipsis/. Date Accessed: November 21, 2017
+
 ### Contributor
+
+Ashlyn M
