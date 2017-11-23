@@ -1,6 +1,6 @@
 # Definition
 
-Occupatio (also known as paralipsis) is a rhetorical device in which an author brings attention to something through an attempt to dismiss it.
+Occupatio (also known as [paralipsis](https://github.com/skwebb/UofA-2017-ENG102/wiki/Paralipsis)) is a rhetorical device in which an author brings attention to something through an attempt to dismiss it.
 
 # Examples
 
