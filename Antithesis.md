@@ -5,7 +5,8 @@ A statement that contrasts itself. A remark is made, and then contradicted withi
 ## Examples 
 ####Examples in Literature
 - "Give every man thy ear, but few thy voice" (William Shakespeare, _Hamlet_)
-####Examples of common 
+####Examples of common sayings
+-"Man proposes, God disposes"
 
 ### Sources
 
