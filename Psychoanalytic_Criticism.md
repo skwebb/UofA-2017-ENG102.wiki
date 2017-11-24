@@ -1,12 +1,12 @@
 # Definition
- Psychoanalytic criticism is one of the lenses through which we can study texts. In this specific form of criticism, 
+ Psychoanalytic criticism is one of the lenses through which we can study texts. In this form of literary criticism, Sigmund Freud's views of psychology (called psychoanalysis) are used to read a text. Freud's work focused on subconscious desires, and he believed that our behaviour as humans is driven by our subconscious mind. He believed that the subconscious mind holds thoughts that unknowingly to the person, effects their actions and behaviour. When using this form of criticism, one would interpret certain characters actions as being due to their subconscious desires.
+
+## Examples
 
 
-###Sources
+### Sources
 
 https://owl.english.purdue.edu/owl/resource/722/04/
 
-
 ## Contributor
-
 Jenna C.
