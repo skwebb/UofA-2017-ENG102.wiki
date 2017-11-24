@@ -1,8 +1,11 @@
 # Defintion
 
-A statement that contrasts itself. The statement is contradicted in order to bring emphasis to the statement being made. Antithesis can also be used to contrast characters in a book, or movie.
+A statement that contrasts itself. A remark is made, and then contradicted within that same sentence. This is used to show emphasis and give meaning to the whole statement. Antithesis can also be used to contrast characters in a book, or movie.
 
 ## Examples 
+####Examples in Literature
+- "Give every man thy ear, but few thy voice" (William Shakespeare, _Hamlet_)
+####Examples of common 
 
 ### Sources
 
