@@ -19,6 +19,7 @@ In The Great Gatsby, the protagonist Gatsby continually attempts to win the love
 ### Sources
 https://www.merriam-webster.com/dictionary/epigraph
 http://www.huffingtonpost.ca/entry/17-incredible-epigraphs_n_5078047
+
 Shelley, Mary Wollstonecraft, 1797-1851. Frankenstein, Or, The Modern Prometheus : the 1818 Text. Oxford ; New York :Oxford University Press, 1998. Print.
 
 #### Contributors
