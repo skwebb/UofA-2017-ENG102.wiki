@@ -15,5 +15,5 @@ The verb 'carried' can be applied to both the "strobe light" and "the responsibi
 
 OBrien, Tim. The things they carried. Thorndike Press, 2017.
 
-#### Contributer
+### Contributor
 Casey M
