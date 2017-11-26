@@ -4,7 +4,9 @@ Ecocriticism is the interdisciplinary study of the relationship of literature an
 Annihilation presents various examples of Ecocriticism throughout, more specific examples will be added soon. 
 ## Citations
 http://www.oxfordbibliographies.com/view/document/obo-9780190221911/obo-9780190221911-0014.xml
+
 https://en.wikipedia.org/wiki/Ecocriticism
+
 http://www.oxfordbibliographies.com/view/document/obo-9780190221911/obo-9780190221911-0014.xml
 ### Contributor
 Wesley Bengtson
