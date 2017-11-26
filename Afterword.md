@@ -4,14 +4,13 @@ A passage added at the end of the novel, usually written by an individual other 
 
 ## Example
 
-
+Ayn Rand's _The Fountainhead_ has an afterword at the end of the novel written by Leonard Peikoff. In this small section, it discusses the characters in depth and mentions other information regarding the book's development.
 
 ### Source
 
 "Afterword, n." OED Online. Oxford University Press, June 2017. Web. 25 November 2017. http://www.oed.com.login.ezproxy.library.ualberta.ca/view/Entry/3721?redirectedFrom=afterword#eid
 
-Shelley, Mary Wollstonecraft. Frankenstein; or, the Modern Prometheus. The Original 1818 Text, Broadview Press, 1994.
-
+Rand, Ayn. The Fountainhead, New American Library, 1994.
 
 ### Contributor
 Casey M
