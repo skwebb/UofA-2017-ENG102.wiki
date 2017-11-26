@@ -1,6 +1,6 @@
 # Definition
 
-A figure of speech whereby a word refers to other words within the same sentence. It may apply to one word specifically or multiple words in different senses. This term is similar to Zeugma. 
+A figure of speech where a word refers to other words within the same sentence. It may apply to one word specifically or multiple words in different senses. This term is similar to Zeugma. 
 
 ## Example
 
