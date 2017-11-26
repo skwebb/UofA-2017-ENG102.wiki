@@ -1,6 +1,6 @@
 # Definition
 
-A figure of speech where a word refers to other words within the same sentence. It may apply to one word specifically or multiple words in different senses. Also, see [Zuegma](https://github.com/skwebb/UofA-2017-ENG102/wiki/Zuegma).
+A figure of speech where a word refers to other words within the same sentence. It may apply to one word specifically or multiple words in different senses. Also see [Zuegma](https://github.com/skwebb/UofA-2017-ENG102/wiki/Zuegma).
 
 ## Example
 
