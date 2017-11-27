@@ -8,13 +8,13 @@ A statement that contrasts itself. A remark is made, and then contradicted withi
 - "Give every man thy ear, but few thy voice" (William Shakespeare, _Hamlet_)
 
 #### Examples of common sayings
--"Man proposes, God disposes"
+- "Man proposes, God disposes"
 
 ### Sources
 
-http://www.oed.com/view/Entry/8893?redirectedFrom=antithesis&
+"antithesis, n." OED Online, Oxford University Press, June 2017, www.oed.com/view/Entry/8893. Accessed 26 November 2017.
 
-http://www.dictionary.com/browse/antithesis
+"antithesis". Dictionary.com Unabridged. Random House, Inc. 27 Nov. 2017. <Dictionary.com http://www.dictionary.com/browse/antithesis>.
 
 ### Contributor 
 
