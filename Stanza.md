@@ -6,3 +6,6 @@ In Robert Burns' poem "Halloween", there are 28 stanzas as there are 28 groups o
 
 ## Sources
 "Stanza"._The Oxford Dictionary of Literary Terms_. 4th ed., 2015, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-1080?rskey=TN7SRq&result=1101. Accessed 18 November 2017
+
+#### Contributor 
+Miranda M
