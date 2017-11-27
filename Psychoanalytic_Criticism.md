@@ -7,7 +7,8 @@
 
 https://owl.english.purdue.edu/owl/resource/722/04/
 > > 
-http://www.oxfordreference.com/view/10.1093/oi/authority.20110803100352643
+"psychoanalytic criticism." Oxford Reference. 2007-01-01. . Date of access 26 Nov. 2017, <http://www.oxfordreference.com/view/10.1093/oi/authority.20110803100352643>
 
 ## Contributor
+
 Jenna C.
