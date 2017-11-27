@@ -11,5 +11,5 @@ Following Mary Wollstonecraft Shelley's _Frankenstein; or, the Modern Prometheus
 Shelley, Mary Wollstonecraft. _Frankenstein; Or, The Modern Prometheus._ The original 1818 text. 3rd Edition.
 D.L. Macdonald and Kathleen Scherf, eds. Broadview, 2012, pp. 223-357
 
-####Contributor
+#### Contributor
 Miranda M
