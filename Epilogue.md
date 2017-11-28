@@ -1,5 +1,5 @@
 # Definition
-A section at the end of a text that completes a narrative.
+A section at the end of a text that brings closure to a narrative and reveals the fates of some characters.
 
 ## Examples
 
