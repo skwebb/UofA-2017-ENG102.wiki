@@ -1,8 +1,8 @@
-#Definition
+# Definition
 
-##Examples
+## Examples
 
-##Sources
+## Sources
 
-###Contributor
+### Contributor
 Ben G.
