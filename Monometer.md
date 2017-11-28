@@ -26,6 +26,8 @@ Farewell.
 
 Herrick, Robert. "Works of Robert Herrick," Vol. I, Alfred Pollard, ed. London, Lawrence and Bullen, 1891. 222-223.
 
+"Monometer," Collins Dictionary, _[https://www.collinsdictionary.com/dictionary/english/monometer](https://www.collinsdictionary.com/dictionary/english/monometer)_, Accessed Nov 27. 2017.
+
 ### Creator
 
 Cameron M
