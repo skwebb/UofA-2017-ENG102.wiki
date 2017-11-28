@@ -10,7 +10,7 @@ Fair is foul, foul is fair(Shakespeare, Act 1 Scene 1)
 
 Shakespeare, William. "MacBeth," Barbara A. Mowat, Paul Werstine, Simon & Schuster, 2013.
 
-"Consonece," Literary Devices, [https://literarydevices.net/consonance/](https://literarydevices.net/consonance/) , Accessed Nov. 27 2017.
+"Consonece," Literary Devices, _[_https://literarydevices.net/consonance/](https://literarydevices.net/consonance/)__ , Accessed Nov. 27 2017.
 
 ### Creator
 
