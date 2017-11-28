@@ -1,8 +1,12 @@
 # Definition 
-
+An extreme simplification, making something significantly less complex, resulting in a distortion or misunderstanding of the meaning of that which is being made less complex. 
 ## Examples
  
 ## Sources
+"oversimplification." _New _Oxford American Dictionary._Eds. Stevenson, Angus, and Christine A. Lindberg. : Oxford 
+ University Press, 2010. _Oxford Reference._ 
+ http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780195392883.001.0001/m_en_us0000642. Accessed 28 November 2017.
 
+"oversimplification, n." _OED Online,_Oxford University Press, June 2017, www.oed.com/view/Entry/135078. Accessed 28 November 2017.  
 ### Contributor 
 Shayna E
