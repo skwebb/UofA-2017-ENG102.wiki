@@ -1,12 +1,20 @@
 # Definition
-A section at the end of a text that brings closure to a narrative and reveals the fates of some characters.
+A section at the end of a text. Unlike a conclusion, they occur after the main plot has concluded to reveal the fates of characters and tie up loose ends. They can occur tangent to the plot.
 
 ## Examples
+Epilogues play during credits in many Pixar films such as *Cars* and *Toy Story 3* as well as Marvel films such as *Iron Man* and *Thor.*
 
 ## Sources
 Editors. "Epilogue". The Literary Encyclopedia. First published 01 November 2001
 [https://www.litencyc.com/php/stopics.php?rec=true&UID=346, accessed 28 November 2017.]
 
+*Cars.* Directed by John Lasseter. Walt Disney Pictures, 2006.
+
+*Toy Story 3.* Directed by Lee Unkrich. Walt Disney Pictures, 2010.
+
+*Iron Man.* Directed by Jon Favreau. Marvel Studios, 2008.
+
+*Thor.* Directed by Kenneth Branagh. Marvel Studios, 2011.
 
 
 ### Contributor
