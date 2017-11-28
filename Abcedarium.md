@@ -9,8 +9,7 @@ An abecedarium is an alphabet, usually from an ancient writing system or inscrip
 
 ### Source
 
-"Abecedarium"
-http://www.oed.com.login.ezproxy.library.ualberta.ca/view/Entry/247499?redirectedFrom=Abcedarium#eid
+"Discover the story of English, More Than 600,000 words, over a thousand years." Home: Oxford English Dictionary, http://www.oed.com.login.ezproxy.library.ualberta.ca/view/Entry/247499?redirectedFrom=Abcedarium#eid
 
 ### Contributor
 Casey M
