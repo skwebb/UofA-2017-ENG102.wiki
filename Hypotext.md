@@ -6,9 +6,9 @@ Hypotext is an original work, of which another later text is based on. The earli
 
 ### Sources
 
-https://books.google.ca/books?id=ANBLPmfvSusC&pg=PA100&redir_esc=y#v=onepage&q&f=false
+Martin, Bronwen, and Felizitas Ringham. Key terms in semiotics. Continuum, 2006. (page 99).
 
-https://www.revolvy.com/main/index.php?s=Hypotext
+Gérard Genette. _Palimpsests: Literature in the Second Degree_. University of Nebraska Press, 1997. (page 5).
 
 #### Contributor 
 Jenna C.
