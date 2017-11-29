@@ -10,9 +10,9 @@ As long as humans live = "So long as men can breathe or eyes can see" (Shakespea
 
 ### Sources
 
-"periphrasis." Oxford Reference. 2008-01-01. . Date of access 28 Nov. 2017, www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110803100317925
+"periphrasis." Oxford Reference. 2008-01-01. www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110803100317925. Accessed November 28, 2017. 
 
-“Periphrasis Examples and Definition.” Literary Devices, 24 Apr. 2016, www.literarydevices.com/periphrasis/.
+“Periphrasis Examples and Definition.” Literary Devices, 24 Apr. 2016, www.literarydevices.com/periphrasis/. Accessed November 28, 2017. 
 
 
 #### Contributor 
