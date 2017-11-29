@@ -4,9 +4,9 @@ Using two or more words to express something that is usually only expressed as o
 
 ## Examples
 
-Lord Voldemort = "He-Who-Must-Not-Be-Named" (J.K. Rowling, Harry Potter and the Order of the Pheonix) 
+i)Lord Voldemort = "He-Who-Must-Not-Be-Named" (J.K. Rowling, Harry Potter and the Order of the Pheonix) 
 
-As long as humans live = "So long as men can breathe or eyes can see" (Shakespeare, Sonnet 18) 
+ii)As long as humans live = "So long as men can breathe or eyes can see" (Shakespeare, Sonnet 18) 
 
 ### Sources
 
