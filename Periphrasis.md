@@ -1,6 +1,6 @@
 # Definition 
 
-Using two or more words to express something that is usually only expressed as one word or phrase. It is often used in novels as dialogue to portray a character's roundabout way of speaking. This technique is also found in poetry to describe something in a new way that readers may not have thought of before. Synonyms may include; "circumlocution" and "kenning," often used in poetry. 
+Using two or more words to express something that is usually only expressed as one word or phrase. It is often used in novels as dialogue to portray a character's roundabout way of speaking. This technique is also found in poetry to describe something in a new way that readers may not have thought of before. Synonyms may include; "circumlocution" and "kenning".
 
 ## Examples
 
