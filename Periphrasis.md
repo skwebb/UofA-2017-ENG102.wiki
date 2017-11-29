@@ -1,10 +1,11 @@
-Definition 
+#Definition 
+
 Using two or more words to express a relationship that is usually only expressed as one word 
-*nor finished*
 
-Examples
+##Examples
 
-Sources
+###Sources
 
-Conteibutor 
+####Contributor 
+
 Tayler E
