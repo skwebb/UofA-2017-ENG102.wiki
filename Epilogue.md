@@ -17,6 +17,8 @@ Epilogues play during credits in many Pixar films such as *Cars* and *Toy Story 
 Editors. "Epilogue". The Literary Encyclopedia. First published 01 November 2001
 [https://www.litencyc.com/php/stopics.php?rec=true&UID=346, accessed 28 November 2017.]
 
+Shakespeare, William. *Romeo and Juliet.* 1597.
+
 *Cars.* Directed by John Lasseter. Walt Disney Pictures, 2006.
 
 *Toy Story 3.* Directed by Lee Unkrich. Walt Disney Pictures, 2010.
