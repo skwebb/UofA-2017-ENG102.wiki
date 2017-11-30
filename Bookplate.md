@@ -1,8 +1,13 @@
 # Defintion
-A book plate, or an ex-libres was used to give tribute to an individual after they donated a book from their private library. Ex-libres can be used to determine the origion of a novel, as well as creating an idea of where to book came from. 
+A book plate, or an ex-libres was used to give tribute to an individual after they donated a book from their private library. Ex-libres can be used to determine the origin of a novel, as well as a timeline of the events throughout a books history.Book plates generally contain the individuals name, as well a form of artwork.
 
 ## Examples
-In the "Letters of John Keats" by Sidney Colvin which is in the Rutherford north on the 5th floor their is an ex-libres posted on the front cover of the book.
+The "Letters of John Keats" by Sidney Colvin is located in the Rutherford north on the 5th floor, it contains a bookplate dedicated to the old owner. The reader can see the name Thomas B Morner printed within the bookplate.  
+
+![](<a href="http://tinypic.com?ref=241o2fb" target="_blank"><img src="http://i67.tinypic.com/241o2fb.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
+
 
 #### Contributors
 Seth Mutch
