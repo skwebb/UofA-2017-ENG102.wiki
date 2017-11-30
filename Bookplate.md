@@ -7,7 +7,7 @@ The "Letters of John Keats" by Sidney Colvin is located in the Rutherford north 
 ![](<a href="http://tinypic.com?ref=241o2fb" target="_blank"><img src="http://i67.tinypic.com/241o2fb.png" border="0" alt="Image and video hosting by TinyPic"></a>)
 
 
-
-
+Gorge Washingtons bookplate displays an inscription "Exitus Acta Probat" which translates too "The ends justify the means" 
+![](https://content.artofmanliness.com/uploads/2014/04/washington.jpg)
 #### Contributors
 Seth Mutch
