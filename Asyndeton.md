@@ -5,7 +5,7 @@ Asyndeton:
 * Hear no evil, see no evil, speak no evil  
 * I came, I saw, I conquered -Julius Caesar  
 * "I felt a kind of itchiness come over me, but I said nothing, did nothing" (Vandermeer 27). Although a conjunction ("but") is present between the first and second phrases, a conjunction is missing between "said nothing" and "did nothing."  
-
+* When the biologist finds the stack of journals in the lighthouse, she saw the journal written by her husband. and felt that "the brightness washed over [her] in unending waves and connected [her] to the earth, the water, the trees, the air, as [she] opened up and kept on opening" (Vandermeer 160)
 Polysyndeton:  
 * "I have never done well in cities, even though I lived in one by necessity- because my husband needed to be there, because the best jobs for me were there, because I had self-destructed when I'd had opportunities in the field" (Vandermeer 155).
 ## Sources
