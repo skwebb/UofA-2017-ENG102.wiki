@@ -7,6 +7,6 @@ Critique of Phenomenological Theory. http://www.wilderdom.com/personality/L10-3C
 Epistemology. Oxford English Dictionary. http://www.oed.com/view/Entry/63546?redirectedFrom=epistemology#eid        Accessed 30 Dec. 2017  
 Ontology. Oxford English Dictionary. http://www.oed.com/view/Entry/131551?redirectedFrom=ontology#eid Accessed 30 Dec. 2017  
 Phenomenological Criticism. http://home.earthlink.net/~potterama/Michele/projects/hyper/phen.html. Accessed 30 Dec. 2017
-
+Vandermeer, Jeff. Annihilation. HarperCollinsPublishersLtd, 2014.  
 ### Contributor
 Laura C.
