@@ -1,5 +1,7 @@
 # Definition
 This is the type of criticism utilized when one reads a piece of literature while remaining unbiased regarding views of ontology (the "nature of being") and epistemology (the philosophy of "knowledge and understanding"). By eliminating these predispositions, one is able to separate his or her own perspective from the unique one in which he or she reads.
+## Examples
+In the novel, Annihilation, the members of the expeditions are told that they are not allowed to compare notes when they record their observations ( Vandermeer).  Although the motives of Southern Reach are unclear when it comes to the past expeditions, the Southern Reach clearly wants to ensure that the journals are written in a phenomenological manner, to ensure each journal comes with the unique perspective of its author.
 ## Sources
 Critique of Phenomenological Theory. http://www.wilderdom.com/personality/L10-3CritiquePhenomenologicalTheory.html. Accessed 30 Dec. 2017.  
 Epistemology. Oxford English Dictionary. http://www.oed.com/view/Entry/63546?redirectedFrom=epistemology#eid        Accessed 30 Dec. 2017  
