@@ -1,6 +1,6 @@
 # Definition
 
-A section in which a long poem is divided for thematic purposes. Cantos and Stanzas are sometimes interchangeable.
+A section in which a long poem is divided for thematic purposes. Cantos are typically consistent in length within an individual work, but can often vary in length from one poem to another. Cantos and Stanzas are sometimes interchangeable.
 
 ## Examples
 
