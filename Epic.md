@@ -3,8 +3,11 @@ Epic Poetry is a long narrative form of poetry, often depicting heroic deeds or 
 ## Examples
 
 Homer's Iliad and the Odyssey (1716 AD, 1756 AD)
+
 Virgil's Aeneid (1874)
+
 Dante - The Divine Comedy (1320 AD)
+
 Beowulf (1010 AD)
 
 ## Citations
