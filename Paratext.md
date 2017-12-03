@@ -5,14 +5,11 @@ There are several kinds of paratext, including prefaces, introductions, foreword
 
 # Examples
 
+The graphical covers of Annihilation and Frankenstein are forms of paratext
 
 # Sources
 
 Oxford dictionary of literary terms
-
-Annihilation by Jeff Vandermeer
-
-Frankenstein by Mary Shelley
 
 # Contributor
 
