@@ -1,4 +1,8 @@
 # Definition
+A bibliography is a page following a piece of work- whether it be a novel, essay or some other prose- that lists any scholarly sources referenced.  A bibliography (or works cited page) can take form in many formats, including MLA, which will be used in this class, CSE or APA.
 ## Example
+In the novel, "Frankenstein; or the Modern Prometheus" by Mary Shelley, many allusions are made to various pieces of literature throughout the book, and are acknowledged in the footnotes located at the bottom of a page.  However, starting on page 360, a full citation for each scholarly source referenced can be found.
+## Sources
+"Bibliography" Oxford Reference. http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110818112735466. Accessed Dec. 3 2017.
 ### Contributor
 Laura C.
