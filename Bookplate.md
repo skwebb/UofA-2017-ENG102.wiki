@@ -14,5 +14,11 @@ Gorge Washingtons bookplate displays an inscription "Exitus Acta Probat" which t
 
 
 ![](https://content.artofmanliness.com/uploads/2014/04/washington.jpg)
+
+### Sources used:
+McKay, Brett and Kate. “Ex Libris: The Bookplates of 31 Famous Men.” The Art of Manliness, 28 Nov. 2017, www.artofmanliness.com/2014/04/28/ex-libris-the-bookplates-of-31-famous-men/.
+
+
+
 #### Contributors
 Seth Mutch
