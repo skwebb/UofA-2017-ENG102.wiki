@@ -3,9 +3,12 @@ A masculine rhyme is between words that either only contain one syllable or betw
 
 ## Examples 
 single syllable words: 
+
 Excerpt from "To His Coy Mistress" by Andrew Marvell 
-  "And your quaint honour turn to dust,
+ 
+ "And your quaint honour turn to dust,
    And into ashes all my lust"
+
 The single syllable words dust and lust at the end of each line act as masculine rhyme.
 
 ## Sources
