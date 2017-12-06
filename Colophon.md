@@ -15,4 +15,4 @@ At the end of the novel Annihilation by Jeff Vandermeer he wrote a acknowledgeme
 
 
 ### Contributor
-Emery W  
+Emery Wilson
