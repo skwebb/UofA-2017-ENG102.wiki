@@ -7,7 +7,8 @@ single syllable words:
 Excerpt from "To His Coy Mistress" by Andrew Marvell 
  
  "And your quaint honour turn to dust,
-   And into ashes all my lust"
+   
+And into ashes all my lust"
 
 The single syllable words dust and lust at the end of each line act as masculine rhyme.
 
