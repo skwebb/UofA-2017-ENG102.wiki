@@ -17,4 +17,4 @@ Shelley, Mary. Frankenstein. 3rd ed., Broadview Editions, 2012
 
 VanderMeer, Jeff. Annihilation. Book 1 of the Southern Reach Trilogy. HarperCollins Publishers Ltd. 2014. 
 #### Contributor 
-Kaila W
+Kaila Wirth
