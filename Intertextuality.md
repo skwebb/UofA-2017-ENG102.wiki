@@ -7,6 +7,7 @@ Intertextuality is used multiple times throughout Mary Shelly's Frankenstein. On
 ### Sources 
 "Intertextuality" Dictionary.com http://www.dictionary.com/browse/intertextuality 
 
+Shelley, Mary. Frankenstein. 3rd ed., Broadview Editions, 2012
 
 #### Contributor 
 Kaila Wirth
