@@ -3,8 +3,8 @@
 
 ## Examples 
 1. Referring to Washington DC as the United States political hot seat
-2. A pen also known as a written word
-3. In Frankenstein, referring to the monster as Adam.   
+2. A pen, is also known as a written word
+3. In Frankenstein, the monster is referred to as the fiend, the wretch, the daemon, and Adam. The use of a variety of different names keeps the idea of the monster exciting.       
 4. In Annihilation calling creature that is writing the words in the tunnel the Crawler. The Crawler is a unique name, which causes the readers to be intrigued.    
 5. Also in Annihilation, the four women, the Biologist, the Anthropologist, the Surveyor, and the Psychologist all are not given actual names, they are only referred to by their occupations. This is not a very common thing for the author to do, which makes the readers want to read on to see if there a a reason behind the choice of style.    
 
@@ -15,5 +15,6 @@
 
 Shelley, Mary. Frankenstein. 3rd ed., Broadview Editions, 2012
 
+VanderMeer, Jeff. Annihilation. Book 1 of the Southern Reach Trilogy. HarperCollins Publishers Ltd. 2014. 
 #### Contributor 
 Kaila W
