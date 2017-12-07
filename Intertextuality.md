@@ -6,4 +6,4 @@ In Mary Shelly's Frankenstein an example could be the footnotes that are at the 
 ### Sources 
 "Intertextuality" Dictionary.com http://www.dictionary.com/browse/intertextuality 
 #### Contributor 
-Kaila W. 
+Kaila Wirth
