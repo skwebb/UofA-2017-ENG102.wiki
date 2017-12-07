@@ -5,8 +5,9 @@ A fable is normally a short fictional story that consists of strong dictation an
 ## Examples 
 
 Many fairy tales are fables such as:
-1) The tortoise and the hare 
-2) The boy who cried wolf 
+1) The tortoise and the hare. This fable teaches the lesson that doing things fast and carelessly is not the way to succeed, rather doing things slowly and steadily will allow you to have more success. 
+2) The boy who cried wolf. The moral of this story 
+These examples could also be considered beats fables, as they  
 
 ### Sources 
 
