@@ -4,9 +4,9 @@
 ## Examples 
 1. Referring to Washington DC as the United States political hot seat
 2. A pen also known as a written word
-3. In Frankenstein referring to the monster as Adam 
-4. In Annihilation calling thing that is writing the words in the tunnel the Crawler 
-5. 
+3. In Frankenstein, referring to the monster as Adam.   
+4. In Annihilation calling creature that is writing the words in the tunnel the Crawler. The Crawler is a unique name, which causes the readers to be intrigued.    
+5. Also in Annihilation, the four women, the Biologist, the Anthropologist, the Surveyor, and the Psychologist all are not given actual names, they are only referred to by their occupations. This is not a very common thing for the author to do, which makes the readers want to read on to see if there a a reason behind the choice of style.    
 
 ### Sources 
 "Oxford Dictionary of Literary Terms". Metonymy, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-718?rskey=0DIsKR&result=721
