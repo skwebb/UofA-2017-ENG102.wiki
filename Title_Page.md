@@ -14,5 +14,6 @@ https://www.merriam-webster.com/dictionary/title%20page
 VanderMeer, Jeff. Annihilation. Book 1 of the Southern Reach Trilogy. HarperCollins Publishers Ltd. 2014.
 
 #### Contributer 
-Michaela Rowlinson 
+Michaela Rowlinson
+ 
 Kaila Wirth 
