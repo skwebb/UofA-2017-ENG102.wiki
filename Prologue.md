@@ -19,11 +19,6 @@ Which, but their children's end, nought could remove,
 Is now the two hours' traffic of our stage;
 The which if you with patient ears attend,
 What here shall miss, our toil shall strive to mend.
-
-In Frankenstein, the preface is presented on the page9 to page11.
-
-In Annihilation, the preface is on the fold of the cover page. It is about the description about Area X and introduction about the expedition team.
-
 ### Sources
 "prologue, n." Oxford English Dictionary,
 http://www.oed.com/view/Entry/152375?rskey=aBivAI&result=1&isAdvanced=false#eid
@@ -32,9 +27,5 @@ http://www.oed.com/view/Entry/152375?rskey=aBivAI&result=1&isAdvanced=false#eid
 https://en.wikipedia.org/wiki/Prologue
 
 Shakespeare, William. Romeo and Juliet, http://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.0.html
-
-Shelly, Mary. Frankenstein, the original 1818 text. 3rd edition. D.L. Macdonald and Kathleen Scherf. Broadview editions, 2012.
-
-VanderMeer, Jeff. Annihilation. Book 1 of The Southern Reach Trilogy. HarperCollinsPublishersLtd, 2014.
 #### Contributor
 Chenyue Y
