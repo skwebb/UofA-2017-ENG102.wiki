@@ -33,6 +33,8 @@ https://en.wikipedia.org/wiki/Prologue
 
 Shakespeare, William. Romeo and Juliet, http://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.0.html
 
-Shelly, Mary. Frankenstein, the original 1818 text. 3rd edition. D.L. Macdonald and Kathleen Scherf. Broadview editions.
+Shelly, Mary. Frankenstein, the original 1818 text. 3rd edition. D.L. Macdonald and Kathleen Scherf. Broadview editions, 2012.
+
+VanderMeer, Jeff. Annihilation. Book 1 of The Southern Reach Trilogy. HarperCollinsPublishersLtd, 2014.
 #### Contributor
 Chenyue Y
