@@ -1,7 +1,8 @@
 # Definition 
 An extreme simplification, making something significantly less complex, resulting in a distortion or misunderstanding of the meaning of that which is being made less complex. 
 ## Examples
- 
+In Annihilation, when the biologist asks "... Why did you abandon us?" to the psychologist who replied saying "The expedition had been compromised." This is a very simplified statement behind the actual reason for the chaos that has happened so far in Area X, and the reason for the psychologist leaving the rest of the group.   
+
 ## Sources
 "oversimplification." _Dictionary.com Unabridged._Random House, Inc, http://www.dictionary.com/browse/oversimplification. Accessed 28 November 2017.
 
@@ -17,3 +18,5 @@ An extreme simplification, making something significantly less complex, resultin
 
 ### Contributor 
 Shayna E
+
+Kaila Wirth
