@@ -3,7 +3,7 @@ Prologue is the preface or opening of a literature work, which mainly introduces
 ## Examples
 Romeo and Juliet
 
-"PROLOGUE
+PROLOGUE
 
 Two households, both alike in dignity,
 In fair Verona, where we lay our scene,
@@ -18,8 +18,11 @@ And the continuance of their parents' rage,
 Which, but their children's end, nought could remove,
 Is now the two hours' traffic of our stage;
 The which if you with patient ears attend,
-What here shall miss, our toil shall strive to mend."
+What here shall miss, our toil shall strive to mend.
 
+In Frankenstein, the preface is presented on the page9 to page11.
+
+In Annihilation, the preface is on the fold of the cover page. It is about the description about Area X and introduction about the expedition team.
 
 ### Sources
 "prologue, n." Oxford English Dictionary,
@@ -29,5 +32,7 @@ http://www.oed.com/view/Entry/152375?rskey=aBivAI&result=1&isAdvanced=false#eid
 https://en.wikipedia.org/wiki/Prologue
 
 Shakespeare, William. Romeo and Juliet, http://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.0.html
+
+Shelly, Mary. Frankenstein, the original 1818 text. 3rd edition. D.L. Macdonald and Kathleen Scherf. Broadview editions.
 #### Contributor
 Chenyue Y
