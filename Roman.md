@@ -3,7 +3,6 @@ It is one of the three main sorts of historical fonts in Latin script typography
 ## Examples
 -Times New Roman is one of the roman fonts today. It is the font that we use at most when we write papers and assignments. It is formal for academic issues.
 ### Sources
-"Roman Type". Wikipedia.
-https://en.wikipedia.org/wiki/Roman_type
+"Roman Type". Wikipedia, https://en.wikipedia.org/wiki/Roman_type
 #### Contributor
 Chenyue Y
