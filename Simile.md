@@ -18,7 +18,7 @@ Simile is a figure of speech about comparison with two different objects in a vi
 
 Shelly, Mary. Frankenstein, the original 1818 text. 3rd edition. D.L. Macdonald and Kathleen Scherf. Broadview editions, 2012.
 
-http://examples.yourdictionary.com/examples-of-similes.html Michaela Rowlinson Edited 
+http://examples.yourdictionary.com/examples-of-similes.html  
 #### Contributor
 Chenyue Y
 
