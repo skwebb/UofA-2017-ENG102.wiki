@@ -2,6 +2,7 @@
 Prologue is the preface or opening of a literature work, which mainly introduces the background of the text.It is basically some earlier stories that is related to the main text. Prologue is formed as an introduction of a play.
 ## Examples
 Romeo and Juliet
+
 "PROLOGUE
 
 Two households, both alike in dignity,
@@ -18,6 +19,8 @@ Which, but their children's end, nought could remove,
 Is now the two hours' traffic of our stage;
 The which if you with patient ears attend,
 What here shall miss, our toil shall strive to mend."
+
+
 ### Sources
 "prologue, n." Oxford English Dictionary,
 http://www.oed.com/view/Entry/152375?rskey=aBivAI&result=1&isAdvanced=false#eid
@@ -25,6 +28,6 @@ http://www.oed.com/view/Entry/152375?rskey=aBivAI&result=1&isAdvanced=false#eid
 "Prologue". Wikipedia,
 https://en.wikipedia.org/wiki/Prologue
 
-"Romeo and Juliet", http://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.0.html
+Shakespeare, William. Romeo and Juliet, http://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.0.html
 #### Contributor
 Chenyue Y
