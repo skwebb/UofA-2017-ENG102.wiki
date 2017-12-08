@@ -10,5 +10,6 @@ Simile is a figure of speech about comparison with two different objects in a vi
 -"No one can conceive the variety of feelings which bore me onwards, like a hurricane, in the first enthusiasm of success.(Frankenstein, 80)
 ### Sources
 "Examples of Simile", http://examples.yourdictionary.com/examples-of-similes.html
+Shelly,Mary.Frankenstein
 #### Contributor
 Chenyue Y
