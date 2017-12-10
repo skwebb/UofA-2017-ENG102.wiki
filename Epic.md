@@ -10,11 +10,13 @@ Dante - The Divine Comedy (1320 AD)
 
 Beowulf (1010 AD)
 
-## Citations
+## Sources and Citations
 
 Yoshida, Atsuhiko. “Epic.” Encyclopædia Britannica, Encyclopædia Britannica, inc., 20 Mar. 2014, www.britannica.com/art/epic.
 
-### Contributor
+"Epic." _Online Etymology Dictionary_. https://www.etymonline.com/word/epic
+
+### Contributors
 
 Wesley Bengtson
 Alex T.
