@@ -10,5 +10,9 @@ Beal, Peter. "table of contents." _A Dictionary of English Manuscript Terminolog
 
 VanderMeer, Ann, and Jeff VanderMeer. _The Weird: A Compendium of Strange and Dark Stories_. Tor, 2011. 
 
+Shelley, Mary. Frankenstein. 3rd ed., Broadview Editions, 2012
+
 ### Contributor
 Tiffany M
+
+Kaila Wirth 
