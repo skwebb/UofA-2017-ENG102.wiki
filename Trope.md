@@ -1,6 +1,6 @@
 # Definition 
 
-Any form of altering a word's meaning from being literal to figurative. Often is a figure of speech or literary device.  
+Any form of altering a word's meaning from being literal to figurative. Often is a figure of speech, literary device, or a metaphorical use of a word.    
 
 ## Example
 
@@ -14,6 +14,10 @@ Any form of altering a word's meaning from being literal to figurative. Often is
 
 "Trope". The Literary Encyclopedia. November 1, 2001. https://www-litencyc-com.login.ezproxy.library.ualberta.ca/php/stopics.php?rec=true&UID=1144. Accessed November 28, 2017.
 
+"Trope". English Oxford Living Dictionaries. 2017 Oxford University Press https://en.oxforddictionaries.com/definition/trope 
+
 #### Contributor 
 
 Tayler E 
+
+Kaila Wirth
