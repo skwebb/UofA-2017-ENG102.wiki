@@ -19,3 +19,5 @@ https://www.quora.com/What-are-some-of-the-most-amazing-dedications-you-have-see
 
 #### Contributior 
 Michelle Pulak 
+
+Michaela Rowlinson 
