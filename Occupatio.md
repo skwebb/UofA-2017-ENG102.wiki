@@ -5,7 +5,7 @@ Occupatio (also known as [paralipsis](https://github.com/skwebb/UofA-2017-ENG102
 # Examples
 
 1. I refuse to even mention the time where you borrowed my favourite shirt without asking.
-2. "Did Michael Cassio, when you wooed my lady, know of your love? He did from first to lost. Why dost thou ask? But for a satisfaction of my thought; no further thought." - Othello, William Shakespeare 
+2. "Did Michael Cassio, when you wooed my lady, know of your love? He did from first to lost. Why dost thou ask? But for a satisfaction of my thought; no further thought." (Shakespeare, Othello). 
 
 # Sources
 
