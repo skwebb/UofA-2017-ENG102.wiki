@@ -6,6 +6,8 @@ In "The Rime of the Ancient Mariner" by Samuel Taylor Coleridge, the line "and t
 
 In _Frankenstein; or, the Modern Prometheus_ by Mary Wollstonecraft Shelley, the lines "I could with pleasure have destroyed the cottage and its inhabitants" (Shelley 149) and "this being you must create" (Shelley 155) are examples of hyperbaton. This is because the words in these lines have been rearranged from their normal order. The conventional word order of these lines should be "I could have destroyed the cottage and its inhabitants with pleasure" and "you must create this being".
 
+In _Annihilation_ by Jeff Vandermeer, the words on the tower wall say "_Where lies the strangling fruit that came from the hand of the sinner I shall bring forth the seeds of the dead_" (Vandermeer 23), which is an example of hyperbaton because the conventional word order of the sentence should be "_I shall bring forth the seeds of the dead that came from the hand of the sinner where the strangling fruit lies_". Since the word order is unconventional, this is an example of hyperbaton.
+
 ### Sources
 Coleridge, Samuel Taylor. "The Rime of the Ancient Mariner (1817)." _Wikisource_, 1817, en.wikisource.org/wiki/The_Rime_of_the_Ancient_Mariner_(1817). Accessed 17 October 2017.
 
@@ -15,6 +17,8 @@ Coleridge, Samuel Taylor. "The Rime of the Ancient Mariner (1817)." _Wikisource_
 
 Shelley, Mary Wollstonecraft. _Frankenstein; or, the Modern Prometheus_. The Original 1818 
 Text, Third Edition, Broadview Press, 2012.
+
+Vandermeer, Jeff. _Annihilation_. First Canadian Edition, HarperCollins Publishers Ltd, 2014, pp. 23
 
 ### Contributor
 _Cindy L_
