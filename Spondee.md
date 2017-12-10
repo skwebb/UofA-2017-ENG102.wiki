@@ -11,6 +11,8 @@ _The Song of Hiawatha_ By Henry Wordsworth Longwellow is a poem written in tetra
 Baldick, Chris. "Spondee" _The Oxford Theory Of Literary Terms (4 ed.)._ Oxford University Press, 2015
 http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-1076?rskey=YIxz4V&result=1 Assessed 4 December, 2017
 
+_The Song of Hiawatha_ By Henry Wordsworth Longwellow 
+
 ### Contributer
 
 Ravjot Gill
