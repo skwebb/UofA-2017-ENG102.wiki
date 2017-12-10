@@ -8,6 +8,8 @@ A series of words or images carved or written into/on the surface of something, 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bf/Gortys_law_inscription.jpg)
 
+These are examples of inscription because it is words put upon the surface of something. The first photo is an inscription of writing into a book, showing that there was a previous reader there. The second photo is an inscription into rock, which was often used back in historical times to communicate
+
 ### Sources
 
 "inscription." Oxford Reference. January 1, 2008. www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110803100004721. Accessed November 28, 2017. 
