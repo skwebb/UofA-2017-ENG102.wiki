@@ -8,6 +8,7 @@ Upper Case - Usually at the beginning of a sentence, letter come in two forms m 
 http://www.dictionary.com/browse/glossary
 https://www.merriam-webster.com/dictionary/glossary
 https://www.usingenglish.com/glossary/
+https://www.usingenglish.com/glossary/upper-case.html
 
 #### Contributer 
 Michaela Rowlinson   
