@@ -8,6 +8,8 @@ i) Lord Voldemort = "He-Who-Must-Not-Be-Named" (J.K. Rowling, Harry Potter and t
 
 ii) As long as humans live = "So long as men can breathe or eyes can see" (Shakespeare, Sonnet 18) 
 
+These are examples of periphrasis because the original phrases are short, however they are also said differently using a much longer, complex phrase
+
 ### Sources
 
 "periphrasis." Oxford Reference. 2008-01-01. www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110803100317925. Accessed November 28, 2017. 
