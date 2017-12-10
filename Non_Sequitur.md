@@ -4,7 +4,7 @@ A non sequitur is a conclusion that does not follow, or is not harmonious with t
 When a statement ends in a way that is irrelevant to the statement's beginning. Typically comedic in nature, or used for comedic effect.
 
 # Examples
-An example of this is demonstrated in William Shakespeare's "Hamlet":
+An example of this is demonstrated in William Shakespeare's _Hamlet_:
 
       POLONIUS: If you call me Jephthah, my lord, I have a daughter that I love passing well.
 
