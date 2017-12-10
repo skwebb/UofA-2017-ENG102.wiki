@@ -16,6 +16,7 @@ Yoshida, Atsuhiko. “Epic.” Encyclopædia Britannica, Encyclopædia Britannic
 
 "Epic." _Online Etymology Dictionary_. https://www.etymonline.com/word/epic
 
+Johns-Putra, https://www.litencyc.com/php/stopics.php?rec=true&UID=343
 ### Contributors
 
 Wesley Bengtson
