@@ -13,7 +13,7 @@ The novel _Annihilation_ by Jeff Vandermeer presents some instances reminiscent 
 - The biologist gives the surveyor an ultimatum in the form of either or reasoning following the disappearance of the psychologist, "it's the lighthouse or the tower" (Vandermeer 84). In this case the biologist has framed their situation so that it seems that continuing the expedition with exploring the lighthouse or the tower is the only possibility, when of course they have several options; the biologist had suggested earlier that they could return to the border for extraction, and the surveyor opts for remaining at camp despite the biologist's effort to persuade her, both options that were not considered in the false dilemma presented by the biologist.
 
 ## Sources and Citations
-Bennet, Bo. "False Dilemma." _Logically Falacious_.https://www.logicallyfallacious.com/tools/lp/Bo/LogicalFallacies/94/False-Dilemma
+Bennet, Bo. "False Dilemma." _Logically Falacious_. https://www.logicallyfallacious.com/tools/lp/Bo/LogicalFallacies/94/False-Dilemma
 
 "False Dilemma." _Texas State Department of Philosophy_. http://www.txstate.edu/philosophy/resources/fallacy-definitions/False-Dilemma.html
 
