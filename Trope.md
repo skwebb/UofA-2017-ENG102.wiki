@@ -10,7 +10,7 @@ Any form of altering a word's meaning from being literal to figurative. Often is
 
  [Personification](https://github.com/skwebb/UofA-2017-ENG102/wiki/Personification): Life grabbed me by my neck 
 
-These are all examples of trope because they are literary devices that are in some way making the subject, life, figurative. Saying what life is, what is is like, and giving it human characteristics
+These are all examples of trope because they are literary devices that are in some way making the subject, life, figurative. Saying what life is, what it is like, and giving it human characteristics
 
 ### Sources
 
