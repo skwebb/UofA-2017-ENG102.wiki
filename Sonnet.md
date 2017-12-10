@@ -9,6 +9,8 @@ i) "When I Consider How My Light Is Spent" by John Milton
 
 ii) "Sonnet 18" by Shakespeare  
 
+These examples are sonnets because they have 14 lines. Both examples above are English, having 10 syllables each line
+
 ### Sources
 
 "sonnet." Oxford Reference. January 1, 2009. www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/oi/authority.20110803100518493. Accessed November 28, 2017. 
