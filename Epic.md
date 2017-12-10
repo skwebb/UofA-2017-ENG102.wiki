@@ -1,5 +1,5 @@
 # Definition
-Epic Poetry is a long narrative form of poetry, often depicting heroic deeds or historically significant events. Though originally a form of poetry, the term has since been applied to describe other forms of literature, including novels and theatre, and more modern media such as film.
+Epic Poetry is a long narrative form of poetry, often depicting heroic deeds or historically significant events. Though originally a form of poetry, the term has since been applied to describe other forms of literature, including novels and theatre, and more modern media such as film. The word connotes special status of grandeur. 
 ## Examples
 
 Homer's Iliad and the Odyssey (1716 AD, 1756 AD)
@@ -16,7 +16,7 @@ Yoshida, Atsuhiko. “Epic.” Encyclopædia Britannica, Encyclopædia Britannic
 
 "Epic." _Online Etymology Dictionary_. https://www.etymonline.com/word/epic
 
-Johns-Putra, https://www.litencyc.com/php/stopics.php?rec=true&UID=343
+Johns-Putra, Adeline. "Epic." _The Literary Encyclopedia_. 2004. https://www.litencyc.com/php/stopics.php?rec=true&UID=343
 ### Contributors
 
 Wesley Bengtson
