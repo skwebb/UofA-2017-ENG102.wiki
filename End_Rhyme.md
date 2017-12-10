@@ -11,7 +11,18 @@ In "The Rime of the Ancient Mariner (1817)" by Samuel Taylor Coleridge, the line
 
 > Below the lighthouse top.
 
-has end rhyme between the second and fourth lines, because "drop" and "top" rhyme at the end of the lines. 
+has end rhyme between the second and fourth lines, because "drop" and "top" rhyme at the end of the lines.
+
+In "Bothwell's Bonny Jane" by Matthew Gregory Lewis, the lines in the verse:
+> Then on they hurried, and on they hied,
+
+> Down Bothwell’s slope so steep and green,
+
+> And soon they reach’d the river’s side ——
+
+> Alas! no Edgar yet was seen!
+
+has end rhyme between the first and third lines, and between second and fourth lines because "hied" and "side", as well as "green" and "seen" rhyme at the end of the lines.
 
 ### Sources
 Coleridge, Samuel Taylor. "The Rime of the Ancient Mariner (1817)." Wikisource, 1817, en.wikisource.org/wiki/The_Rime_of_the_Ancient_Mariner_(1817). Accessed 10 December 2017.
