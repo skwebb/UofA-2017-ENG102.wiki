@@ -8,8 +8,12 @@ In _Frankenstein; or, the Modern Prometheus_ by Mary Wollstonecraft Shelley, the
 
 In _Annihilation_ by Jeff Vandermeer, the words on the tower wall say "_Where lies the strangling fruit that came from the hand of the sinner I shall bring forth the seeds of the dead_" (Vandermeer 23), which is an example of hyperbaton because the conventional word order of the sentence should be "_I shall bring forth the seeds of the dead that came from the hand of the sinner where the strangling fruit lies_". Since the word order is unconventional, this is an example of hyperbaton.
 
+In "Bothwell's Bonny Jane" by Matthew Gregory Lewis, the line "no Edgar yet was seen" (96) is an exampple of hyperbaton because "no Edgar was seen yet" should be the conventional sentence structure for this line. Since this line does not follow the conventional structure, it is an example of hyperbaton.
+
 ### Sources
 Coleridge, Samuel Taylor. "The Rime of the Ancient Mariner (1817)." _Wikisource_, 1817, en.wikisource.org/wiki/The_Rime_of_the_Ancient_Mariner_(1817). Accessed 17 October 2017.
+
+Lewis, Matthew Gregory. "Bothwell's Bonny Jane." _The British Literary Ballads Archive_, literaryballadarchive.com/PDF/Lewis_4_Bothewell_s_Bonny_Jane.pdf. Accessed 10 December 2017.
 
 "Hyperbaton." _Literary Terms_, literaryterms.net/hyperbaton/. Accessed 17 October 2017.
 
