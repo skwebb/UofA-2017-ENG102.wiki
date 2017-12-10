@@ -7,6 +7,7 @@ Occultatio, also called apophasis, is a kind of an irony, whereby one denies tha
 
 ### Sources
 "Apophasis, n." OED Online. Oxford University Press, June 2017. Web. 20 November 2017.
+[http://www.oed.com.login.ezproxy.library.ualberta.ca/view/Entry/9350?redirectedFrom=Apophasis#eid](http://www.oed.com.login.ezproxy.library.ualberta.ca/view/Entry/9350?redirectedFrom=Apophasis#eid)
 
 ### Contributor
 _Delilah D_
