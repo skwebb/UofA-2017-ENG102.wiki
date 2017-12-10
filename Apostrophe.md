@@ -14,6 +14,8 @@ II.) _Hamlet_ by Shakespeare
 
 "Good night, sweet prince,                                                                                             
    And flights of angels sing three to thy rest!" 
+
+These are examples of apostrophe because in each example Shakespeare is turning away from the main subject(ancient stones/sweet prince) and then addressing the walls and angels that are imaginary
  
 ### Sources
 
