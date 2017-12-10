@@ -1,6 +1,6 @@
 # Definition:
 The introduction of a book, stating the subject or the purpose of the book and usually is written by the author.
-## Sources
+## Example
 _Frankenstein_ by Mary Shelly has a preface, Shelly briefly talks about how the novel came to being. 
 ## Citations:
 Garner, Bryan A. "Preface" _Garner's Modern English Usage (4 ed.)._ Oxford University Press, 2016
