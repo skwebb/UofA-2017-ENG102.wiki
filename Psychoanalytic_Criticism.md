@@ -18,3 +18,5 @@ Shelley, Mary. _Frankenstein; Or, the Modern Prometheus_, Edited by D.L Macdonal
 ## Contributor
 
 Jenna C.
+
+Cameron M (editor)
