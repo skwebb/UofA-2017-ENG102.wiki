@@ -22,7 +22,7 @@ Lewis, Matthew Gregory. "Bothwell's Bonny Jane." _The British Literary Ballads A
 Shelley, Mary Wollstonecraft. _Frankenstein; or, the Modern Prometheus_. The Original 1818 
 Text, Third Edition, Broadview Press, 2012.
 
-Vandermeer, Jeff. _Annihilation_. First Canadian Edition, HarperCollins Publishers Ltd, 2014, pp. 23
+Vandermeer, Jeff. _Annihilation_. First Canadian Edition, HarperCollins Publishers Ltd, 2014, pp. 23.
 
 ### Contributor
 _Cindy L_
