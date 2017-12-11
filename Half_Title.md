@@ -1,5 +1,5 @@
 # Definition
-The shorter title of a book, is often found above the longer title or on the recto before the title page. It is not the full title of the book but rather a shorter title the book is also known by. 
+The title which is not found on the title page. "The title or short title of a book, printed on the recto of the leaf preceding the title page or at the head of the first page" (The Canadian Oxford Dictionary).
 
 ## Examples
 For Mary Shelley's _Frankenstein: or, The Modern Prometheus: The Original 1818 Text_. The half-title would be _'Frankenstein.'_
