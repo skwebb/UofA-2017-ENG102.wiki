@@ -3,7 +3,7 @@ A certain presentation/design of text - the alphabet. "An alphabet of any size d
 
 ## Examples 
 - The 3 broad categories are: "Roman, Blackletter (or Gothic), and Celtic" (A Dictionary of Media and Communication).
-- The most commonly used font is the various Roman style fonts.
+- The fonts "most commonly used today are Roman types" (A Dictionary of Media and Communication). 
 - Examples of fonts: Times New Roman, Calibri, Calibri light, Rockwell, Arial, Arial Black, Algerian. 
 ## Sources 
 Chandler, Daniel, and Rod Munday. "typeface." _A Dictionary of Media and Communication_. : Oxford University Press. _Oxford Reference_. 2016.
