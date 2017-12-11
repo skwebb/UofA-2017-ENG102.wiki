@@ -5,7 +5,7 @@ This is a Latin phrase that literally means "after this, so/therefore because of
 If a person bent down to tie their shoe and a car crashed next to them, the argument that the car crashed because the person bent down to tie their shoe would be an example of post hoc ergo propter hoc. This is because there is no guarantee that the action of a person tying their shoes will cause a car crash.
 
 ### Sources
-"Post Hoc Ergo Propter Hoc." The Oxford Dictionary of Philosophy. 3rd ed., 2016, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198735304.001.0001/acref-9780198735304-e-2448. Accessed 25 October 2017.
+"Post Hoc Ergo Propter Hoc." _The Oxford Dictionary of Philosophy_. 3rd ed., 2016, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198735304.001.0001/acref-9780198735304-e-2448. Accessed 25 October 2017.
 
 ### Contributor
 _Cindy L_
