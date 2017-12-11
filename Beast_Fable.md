@@ -4,7 +4,7 @@ Beast fables are a type of [fable](https://github.com/skwebb/UofA-2017-ENG102/wi
 ## Examples
 "The Fatal Marriage" by Aesop. This is a story about a mouse and a lion with the moral that alliances that are driven by greed will often be fatal. Since this story has personified animals and a moral, it can be classified as a beast fable.
 
-"The Ants and the Grasshopper" by Aesop is another example of a beast fable. This is a story about a grasshopper and an ant with the moral that idleness brings want. Since this story has personified insects and a moral, it can be classified as a beast fable.
+"The Ants and the Grasshopper" by Aesop is another example of a beast fable. This is a story about a grasshopper and an ant with the moral that it is best to prepare ahead for days of necessity. Since this story has personified insects and a moral, it can be classified as a beast fable.
 
 ### Sources
 Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
