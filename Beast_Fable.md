@@ -9,7 +9,7 @@ Beast fables are a type of [fable](https://github.com/skwebb/UofA-2017-ENG102/wi
 ### Sources
 Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
 
-Aesop. "The Ants and the Grasshopper." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Ants_and_the_Grasshopper.html. Accessed 10 December 2017.
+Aesop. "The Ants and the Grasshopper." _Aesop's Fables_, www.umass.edu/aesop/content.php?n=0&i=1. Accessed 10 December 2017.
 
 "Beast Fable." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-123. Accessed 17 October 2017.
 
