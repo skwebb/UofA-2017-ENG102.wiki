@@ -2,7 +2,7 @@
 A certain presentation/design of text - the alphabet. "An alphabet of any size designed for reproduction, including different weights (e.g. bold), but excluding variations such as italic" (A Dictionary of Media and Communication).
 
 ## Examples 
-- The 3 broad categories are: "Roman, Blackletter (or Gothic), and Celtic" (A Dictionary of Media and Communication.
+- The 3 broad categories are: "Roman, Blackletter (or Gothic), and Celtic" (A Dictionary of Media and Communication).
 - The most commonly used font is the various Roman style fonts.
 - Examples of fonts: Times New Roman, Calibri, Calibri light, Rockwell, Arial, Arial Black, Algerian. 
 ## Sources 
