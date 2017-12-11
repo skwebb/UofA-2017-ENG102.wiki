@@ -11,7 +11,7 @@ Byron, George Gordon. "Darkness (Byron)." _Wikisource_, 1816, en.wikisource.org/
 
 "Personification." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-867. Accessed 17 October 2017.
 
-Vandermeer, Jeff. _Annihilation_. First Canadian Edition, HarperCollins Publishers Ltd, 2014, pp. 41
+Vandermeer, Jeff. _Annihilation_. First Canadian Edition, HarperCollins Publishers Ltd, 2014, pp. 41.
 
 ### Contributor
 _Cindy L_
