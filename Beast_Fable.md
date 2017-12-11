@@ -7,9 +7,9 @@ Beast fables are a type of [fable](https://github.com/skwebb/UofA-2017-ENG102/wi
 "The Ant and the Grasshopper" by Aesop is another example of a beast fable. This is a story about a grasshopper and an ant with the moral that it is best to prepare ahead for days of necessity. Since this story has personified insects and a moral, it can be classified as a beast fable.
 
 ### Sources
-Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
-
 Aesop. "The Ant and the Grasshopper." _Aesop's Fables_, www.umass.edu/aesop/content.php?n=0&i=1. Accessed 10 December 2017.
+
+Aesop. "The Fatal Marriage." _Aesop's Fables_, 1881. _Litscape_, www.litscape.com/author/Aesop/The_Fatal_Marriage.html. Accessed 17 October 2017.
 
 "Beast Fable." _The Oxford Dictionary of Literary Terms_. 4th ed., 2015, www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780198715443.001.0001/acref-9780198715443-e-123. Accessed 17 October 2017.
 
