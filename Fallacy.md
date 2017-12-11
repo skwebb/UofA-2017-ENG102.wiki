@@ -2,7 +2,7 @@
 A flawed argument that contains an error in logic or reasoning.
 
 ## Examples
-Types of fallacies include:
+Fallacies are often broken down into different categories to describe the type of error that they are making. Some types of fallacies include:
 
 * [[Affective Fallacy|Affective_Fallacy]]
 * [[Intentional Fallacy|Intentional_Fallacy]]
