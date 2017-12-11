@@ -9,9 +9,10 @@ In Margaret Irwin's short story "The Book," the air in Mr Corbett's house is ver
 ## Sources
 "Pathetic Fallacy," Oxford English Dictionary, [http://www.oed.com/view/Entry/138777?redirectedFrom=pathetic+fallacy#eid31758775](http://www.oed.com/view/Entry/138777?redirectedFrom=pathetic+fallacy#eid31758775), Accessed Oct. 25th 2017.
 
-"Pathetic Fallacy," Literary Encyclopedia, [https://www.litencyc.com/php/stopics.php?rec=true&UID=830](https://www.litencyc.com/php/stopics.php?rec=true&UID=830), Accessed Oct. 25th 2017.
+"Pathetic Fallacy," Literary Encyclopedia, [https://www.litencyc.com/php/stopics.php?rec=true&UID=830]
+(https://www.litencyc.com/php/stopics.php?rec=true&UID=830), Accessed Oct. 25th 2017.
 
-Shelley, Mary, _Frankenstein, the original 1818 text, third edition_, Broadview, 2012.
+Shelley, Mary. _Frankenstein; Or, the Modern Prometheus_, Edited by D.L Macdonald and Kathleen Scherf, Broadview, 2012
 
 VanderMeer, Jeff. VanderMeer, Ann."The Book," _The Weird A Compendium of Strange and Dark Stories_, Atlantic Books, 2011.
    
