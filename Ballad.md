@@ -11,7 +11,7 @@ There was a fair maid dwelling',
 Made every youth cry _well-a-way!_   
 Her name was Barbara Allen."
 
-La Belle Dame sans Merci: This is a lyrical ballad which somewhat departs from traditional ballad format especially with the use of meter in the last lines of each stanza.
+La Belle Dame sans Merci: This is a lyrical ballad which somewhat departs from traditional ballad format especially with the use of metre in the last lines of each stanza.
 
 "O what can ail thee, knight-at-arms,  
 Alone and palely loitering?  
