@@ -4,7 +4,7 @@
 "Carl Jung, Swiss psychologist, argued that the root of an archetype is in the “collective unconscious” of mankind. The phrase “collective unconscious” refers to experiences shared by a race or culture." (Literary Devices)
 
 ## Examples
-There are many different types of character archetypes some include, the hero, has good qualities and is usually trying to prevent evil, the villain, who apposes the hero and the innocent youth who undergo the coming of age. (Literary Devices)
+There are many different types of character archetypes some include, the hero, has good qualities and is usually trying to prevent evil, eg. Spiderman, the villain, who apposes the hero, eg. 'Long John Silver from Stevenson’s 'Treasure Island'” and the innocent youth who undergo the coming of age, eg. " Pip in Dickens’ 'Great Expectation'". (Literary Devices)
 
 ### Citations
 Delahoyde, Michael. “Introduction to Literature .” Archetypal Criticism, public.wsu.edu/~delahoyd/archetypal.crit.html. Accessed  December 2017
