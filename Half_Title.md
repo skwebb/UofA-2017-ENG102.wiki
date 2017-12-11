@@ -12,8 +12,8 @@ The title which is not found on the title page. "The title or short title of a b
 
 "recto, adv., n., and adj." _OED Online_, Oxford University Press, June 2017, www.oed.com/view/Entry/160043. Accessed 10 December 2017.
 
-Shelley, Mary Wollstonecraft. Frankenstein; Or, The Modern Prometheus. Eds. Kathleen Dorothy Scherf, and D.L. Macdonald. Third edition [the original 1818 text]. Broadview Press, 2012. 
+Shelley, Mary Wollstonecraft. _Frankenstein_; Or, The Modern Prometheus. Eds. Kathleen Dorothy Scherf, and D.L. Macdonald. Third edition [the original 1818 text]. Broadview Press, 2012. 
 
-VanderMeer, Jeff. Annihilation. Harper Collins Publishers Ltd, 2014.
+VanderMeer, Jeff. _Annihilation_. Harper Collins Publishers Ltd, 2014.
 ### Contributor 
 Shayna E
