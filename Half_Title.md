@@ -3,9 +3,9 @@ The title which is not found on the title page. "The title or short title of a b
 
 - Recto: a leaf on the right-hand side of the book
 ## Examples
-- In Mary Shelley's _Frankenstein_ the first page when you open the book has the title _Frankenstein_ written on it.
+- In Mary Shelley's _Frankenstein_, the first page when you open the book has the title _Frankenstein_ written on it.
 
-- In Jeff VanderMeer's _Annihilation_ the page following the page stating other works by Jeff VanderMeer is the half-title with only _Annihilation_ written on it.
+- In Jeff VanderMeer's _Annihilation_, the page following the page stating other works by Jeff VanderMeer is the half-title with only _Annihilation_ written on it.
 
 ## Sources 
 "half-title." _The Canadian Oxford Dictionary._ Ed. Barber, Katherine. : Oxford University Press, 2014._Oxford Reference._2015, http://www.oxfordreference.com.login.ezproxy.library.ualberta.ca/view/10.1093/acref/9780195418163.001.0001/m_en_ca0030566. Accessed 28 November 2017.
