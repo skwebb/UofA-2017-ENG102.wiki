@@ -18,5 +18,7 @@ Bennet, Bo. "False Dilemma." _Logically Falacious_. https://www.logicallyfallaci
 "False Dilemma." _Texas State Department of Philosophy_. http://www.txstate.edu/philosophy/resources/fallacy-definitions/False-Dilemma.html
 
 "False Dilemma Examples." _SoftSchools.com_. http://www.softschools.com/examples/fallacies/false_dilemma_examples/491/
+
+Vandermeer, Jeff. _Annihilation_, HarperCollins Publishers Ltd. 2014.
 ### Contributor
 Wesley Bengtson
